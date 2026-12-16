@@ -1,0 +1,2103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>East Asia</name>
+    <description>Countries include: China, Japan, Mongolia, North Korea, South Korea</description>
+    <Style id="icon-1511-097138-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-097138-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-097138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-097138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-097138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-097138-nodesc-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1511-097138-nodesc-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1511-097138-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-097138-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-097138-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-3949AB-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-3949AB-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-3949AB">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-3949AB-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-3949AB-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-3949AB-nodesc-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1511-3949AB-nodesc-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1511-3949AB-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-3949AB-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-3949AB-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-9C27B0-nodesc-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1511-9C27B0-nodesc-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1511-9C27B0-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-9C27B0-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-9C27B0-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-3949AB-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1534-3949AB-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1534-3949AB">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-3949AB-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-3949AB-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1534-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1534-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1538-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1538-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1538-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1538-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1538-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1547-097138-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1547-097138-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1547-097138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1547-097138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1547-097138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1547-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1547-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1547-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1547-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1547-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1559-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1559-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1559-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1559-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1559-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-3949AB-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-3949AB-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-3949AB">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-3949AB-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-3949AB-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-3949AB-nodesc-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1577-3949AB-nodesc-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1577-3949AB-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-3949AB-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-3949AB-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-9C27B0-nodesc-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1577-9C27B0-nodesc-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1577-9C27B0-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-9C27B0-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-9C27B0-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1578-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1578-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1578-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1578-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1578-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1596-097138-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-097138-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-097138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-097138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-097138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1596-3949AB-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-3949AB-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-3949AB">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-3949AB-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-3949AB-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1596-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1596-9C27B0-nodesc-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1596-9C27B0-nodesc-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1596-9C27B0-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-9C27B0-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-9C27B0-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1596-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1602-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1602-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1602-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1602-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1602-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1634-3949AB-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1634-3949AB-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1634-3949AB">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1634-3949AB-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1634-3949AB-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1634-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1634-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1634-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1634-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1634-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1684-3949AB-nodesc-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1684-3949AB-nodesc-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1684-3949AB-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1684-3949AB-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1684-3949AB-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1684-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1684-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1684-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1684-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1684-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1688-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1688-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1688-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1688-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1688-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1701-3949AB-nodesc-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1701-3949AB-nodesc-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1701-3949AB-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1701-3949AB-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1701-3949AB-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1701-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1701-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1701-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1701-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1701-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1701-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1701-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1701-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1701-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1701-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1720-097138-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1720-097138-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1720-097138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1720-097138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1720-097138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1720-3949AB-nodesc-normal">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1720-3949AB-nodesc-highlight">
+      <IconStyle>
+        <color>ffab4939</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1720-3949AB-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1720-3949AB-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1720-3949AB-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1720-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1720-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1720-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1720-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1720-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1720-9C27B0-nodesc-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1720-9C27B0-nodesc-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1720-9C27B0-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1720-9C27B0-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1720-9C27B0-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1720-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1720-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1720-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1720-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1720-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1765-006064-normal">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1765-006064-highlight">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1765-006064">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1765-006064-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1765-006064-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1765-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1765-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1765-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1765-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1765-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>China</name>
+      <Placemark>
+        <name>Yarlung Zangbo Grand Canyon</name>
+        <description>hiking, boat cruises</description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <Point>
+          <coordinates>
+            94.936006,29.61217,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zhangjiajie National Forest Park</name>
+        <description><![CDATA[ATTRACTION: Tianzi Mountain<br>hiking]]></description>
+        <styleUrl>#icon-1720-097138</styleUrl>
+        <Point>
+          <coordinates>
+            110.434767,29.315305,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shiziguan Scenic Spot</name>
+        <description>, is famous for its breathtaking canyons, lush greenery, and the viral 500-meter-long Shiziguan Floating Bridge (Bridge of Dreams), which allows pedestrians and cars to travel directly over the rippling river water</description>
+        <styleUrl>#icon-1511-097138</styleUrl>
+        <Point>
+          <coordinates>
+            109.54562,29.97727,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dujiangyan Library</name>
+        <styleUrl>#icon-1511-097138-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            103.6561369,31.0148419,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ka Nasi Lake</name>
+        <description><![CDATA[ATTRACTION: Baihaba to Kanas Trek<br>hiking, boat riding, village exploring (Tuva villages of Hemu and Baihaba), sunrise watching (over Hemu village), local food tasting (lamb, hand-pulled noodles, dairy, honey), trail trekking (Hemu–Kanas route), horse riding<br>WINTER: skiing/snowboarding (Hemu ski resort)]]></description>
+        <styleUrl>#icon-1547-097138</styleUrl>
+        <Point>
+          <coordinates>
+            87.0429996,48.8170057,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Yarlung Zangbo Grand Canyon</name>
+        <description>camping</description>
+        <styleUrl>#icon-1765-006064</styleUrl>
+        <Point>
+          <coordinates>
+            94.9325191,29.6179809,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Japan</name>
+      <Placemark>
+        <name>Wagyu IDATEN</name>
+        <description>People say its a great meal and its inexpensive. Seems like a smaller more family owned place</description>
+        <styleUrl>#icon-1577-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            135.5010546,34.6677597,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ichiran Shinjuku Kabuki-cho</name>
+        <description>famous ramen</description>
+        <styleUrl>#icon-1577-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            139.7015417,35.6943949,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tsukiji Outer Market</name>
+        <styleUrl>#icon-1577-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            139.7702195,35.6649185,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sushi to Shabushabu No.8 umeda store</name>
+        <description>All you can east sushi, wagyu, and seafood for $50</description>
+        <styleUrl>#icon-1577-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            135.5034174,34.7029964,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Benizuru</name>
+        <description>known for their jiggly pancakes</description>
+        <styleUrl>#icon-1577-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            139.7918882,35.7119914,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nishiki Market</name>
+        <styleUrl>#icon-1577-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            135.764723,35.0050258,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cherry Blossom Garden</name>
+        <styleUrl>#icon-1596-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            139.3948812,35.7122789,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nara Park</name>
+        <styleUrl>#icon-1596-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            135.843012,34.685047,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hitachi Seaside Park</name>
+        <description>walk through flower fields</description>
+        <styleUrl>#icon-1596-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            140.5964868,36.405864,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tsubame Onsen</name>
+        <description>hot spring</description>
+        <styleUrl>#icon-1701-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            138.1456442,36.9021339,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Susami Underwater Post Office</name>
+        <description>located 33 meters under water you can scuba dive and put a letter in this mailbox to be sent out to your loved ones.</description>
+        <styleUrl>#icon-1720-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            135.4936968,33.5457366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ōkunoshima</name>
+        <description>thousands of rabbits on this island. they run up to you. just adorable </description>
+        <styleUrl>#icon-1720-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            132.9939774,34.30906,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arashiyama Bamboo Forest</name>
+        <styleUrl>#icon-1720-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            135.6713013,35.0168187,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Street Kart Tour Akihabara #1 by Go-Kart</name>
+        <styleUrl>#icon-1511-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            139.7734396,35.7024955,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>teamLab Planets</name>
+        <styleUrl>#icon-1511-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            139.7897739,35.6491207,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sensō-ji</name>
+        <description>visit the oldest temple in Tokyo </description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            139.7966553,35.7147651,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kiyomizu-dera Temple</name>
+        <styleUrl>#icon-1511-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            139.7124263,36.8074344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Otagi Nenbutsuji Temple</name>
+        <styleUrl>#icon-1511-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            135.6615546,35.0311428,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kinkaku-ji</name>
+        <description>temple</description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            135.7292431,35.03937,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Daigo-ji</name>
+        <styleUrl>#icon-1511-9C27B0-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            135.8193543,34.9511172,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chazuna</name>
+        <description>make your own matcha</description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            135.8056185,34.8965108,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Wood Works Kawagoe</name>
+        <description>make your own chopsticks</description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            139.4835709,35.9233898,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>cafe capyba(capybara cafe tokyo)</name>
+        <description>hangout with capybaras</description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            139.8143766,35.7199925,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>mipig cafe</name>
+        <description>pig cafe</description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            135.4987716,34.6717138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B-PUMP Ogikubo and Shop</name>
+        <description>outdoor climbing</description>
+        <styleUrl>#icon-1511-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            139.6187385,35.7048431,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Mongolia</name>
+    </Folder>
+    <Folder>
+      <name>South Korea</name>
+      <Placemark>
+        <name>Cafe Pokpo</name>
+        <description>amazing view</description>
+        <styleUrl>#icon-1534-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9370339,37.5813283,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Myeongdong Kyoja Main Restaurant</name>
+        <description>michelin star restaurant. known for its mandu dumplings and knife cut noodle soup. This place only serves four dishes</description>
+        <styleUrl>#icon-1577-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.985609,37.5625266,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Myeongdong Night Market</name>
+        <styleUrl>#icon-1577-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            126.9858438,37.5616685,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Saladin Temple</name>
+        <description>in order to get in you take a boat ride or go through a waterfall</description>
+        <styleUrl>#icon-1577-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            127.0597092,37.5400046,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kyochon Pilbang</name>
+        <description>fried chicken speakeasy that has a theme about calligraphy </description>
+        <styleUrl>#icon-1577-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9938508,37.5340714,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hanmiok</name>
+        <description>in a way it resembles hibachi but in its own way</description>
+        <styleUrl>#icon-1577-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            127.0401133,37.5252693,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Woo Mool Zip Hongdae</name>
+        <description>one of the most famous restaurants in korea. the architecture is truly beautiful</description>
+        <styleUrl>#icon-1577-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9266722,37.5556883,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shabu Shabu Restaurant</name>
+        <description>hot pot</description>
+        <styleUrl>#icon-1577-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            127.0382187,37.5254496,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bukhansan National Park</name>
+        <description><![CDATA[ATTRACTION: Baegundae Peak<br>hiking]]></description>
+        <styleUrl>#icon-1596-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9969584,37.6190261,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hyeopjae Beach</name>
+        <styleUrl>#icon-1701-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            126.2398813,33.3942945,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jeongdongjin Beach</name>
+        <styleUrl>#icon-1701-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            129.0348774,37.6904194,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Seogwipo Jeongbang Waterfall</name>
+        <styleUrl>#icon-1720-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            126.5718032,33.2448521,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nami Island</name>
+        <styleUrl>#icon-1720-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            127.5258072,37.7899352,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Songdo Beach</name>
+        <description>air cruise, suspension bridge, swimming</description>
+        <styleUrl>#icon-1634-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            129.0167859,35.0754062,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Yongmeori Coast</name>
+        <description>hiking, snorkeling</description>
+        <styleUrl>#icon-1634-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.3148321,33.2316155,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[ParkJunBeautyLab MyeongDong 2nd [Hair&Scalp] 박준뷰티랩 명동2호점]]></name>
+        <description>scalp treatment</description>
+        <styleUrl>#icon-1511-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9853909,37.5617166,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Royal Palace Villa</name>
+        <description>an architectural masterpiece</description>
+        <styleUrl>#icon-1511-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9992433,37.5336708,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gyeongbokgung Palace</name>
+        <styleUrl>#icon-1511-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            126.977041,37.579617,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Seokchon Lake</name>
+        <description><![CDATA[ATTRACTION: cherry blossoms in spring<br>boat ride, walking]]></description>
+        <styleUrl>#icon-1511-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            127.1040625,37.5105378,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Starfield Library</name>
+        <styleUrl>#icon-1511-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            127.0601188,37.5100586,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ikseon-dong Hanok Village</name>
+        <description>a village with a bunch of cute local cafes and shops</description>
+        <styleUrl>#icon-1511-3949AB</styleUrl>
+        <Point>
+          <coordinates>
+            126.9901271,37.5737132,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Myeondong Shopping Street</name>
+        <styleUrl>#icon-1684-3949AB-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            126.986118,37.5641885,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>SYMBOLS MEANING</name>
+      <Placemark>
+        <name>Buying food</name>
+        <description><![CDATA[This symbol is for places to buy groceries. This won't include supermarkets. Places like a farm or a farmers market will be here]]></description>
+        <styleUrl>#icon-1578-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -58.464775,41.840825,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Restaurants</name>
+        <description>This symbol is for restaurants.</description>
+        <styleUrl>#icon-1577-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -55.956007,41.89149,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cafe/bakery/treats</name>
+        <description>This symbol is for places to get drinks, small meals, treats</description>
+        <styleUrl>#icon-1534-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -53.419691,42.004172,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hiking</name>
+        <description>This symbol is just for a place the ONLY has hiking</description>
+        <styleUrl>#icon-1596-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -50.822029,42.007614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Swimming</name>
+        <description>This symbol is just for a place the ONLY has swimming</description>
+        <styleUrl>#icon-1701-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -48.222661,42.002661,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Skiing/snowbaording</name>
+        <description>This symbol is for a place that ONLY has skiing/snowboarding</description>
+        <styleUrl>#icon-1688-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -45.446866,41.844554,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nature related activities </name>
+        <description><![CDATA[This symbol is for places that are nature related that aren't hiking, swimming, or skiing/snowboarding AND/OR have multiple nature related activates]]></description>
+        <styleUrl>#icon-1634-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -42.622509,41.941124,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nature related activity</name>
+        <description><![CDATA[One nature related activity that isn't swimming, hiking, or skiing/snowboarding]]></description>
+        <styleUrl>#icon-1720-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -39.718889,41.998028,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Non-nature related activites</name>
+        <description>This symbol is for places that are non-nature related. Like escape rooms, trampoline parks, go karting</description>
+        <styleUrl>#icon-1511-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -36.833543,41.946495,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Town</name>
+        <description>This symbol is to represent a town or a large area with surrounding towns like lakes</description>
+        <styleUrl>#icon-1547-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -34.07946,41.927916,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shopping</name>
+        <description>This symbol is for shopping that does not include grocery shopping</description>
+        <styleUrl>#icon-1684-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -31.522894,41.922789,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hotels/Airbnb</name>
+        <description><![CDATA[This symbol is just for hotels, Airbnb's, lodging, cabins, and glamping. However if there is one of these and camping you will have to look in the camping and others symbol]]></description>
+        <styleUrl>#icon-1602-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -28.914609,41.859814,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hostels</name>
+        <description>This symbol its just for hostels</description>
+        <styleUrl>#icon-1559-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -26.191686,41.878015,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Trailersites</name>
+        <description>This symbol is just for places you can park you van/RV. However if this place includes camping it will be under the camping and other symbol</description>
+        <styleUrl>#icon-1538-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -23.459526,41.852371,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Campsites and extra</name>
+        <description>This symbol is for camping with tents. If this place includes more than camping like cabins, and trailer sites it will be under this symbol</description>
+        <styleUrl>#icon-1765-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -20.626194,41.868911,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

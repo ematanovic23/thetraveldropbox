@@ -1,0 +1,3291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>New York City</name>
+    <description/>
+    <Style id="icon-1501-01579B-nodesc-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1501-01579B-nodesc-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1501-01579B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1501-01579B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1501-01579B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1501-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1501-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1501-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1501-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1501-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1501-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1501-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1501-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1501-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1501-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1501-AFB42B-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1501-AFB42B-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1501-AFB42B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1501-AFB42B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1501-AFB42B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1501-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1501-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1501-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1501-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1501-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-01579B-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-01579B-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-01579B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-01579B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-01579B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-01579B-nodesc-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1511-01579B-nodesc-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1511-01579B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-01579B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-01579B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1511-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1511-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-AFB42B-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-AFB42B-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-AFB42B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-AFB42B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-AFB42B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-AFB42B-nodesc-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1511-AFB42B-nodesc-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1511-AFB42B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-AFB42B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-AFB42B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1511-F57C00-normal">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1511-F57C00-highlight">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1511-F57C00">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1511-F57C00-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1511-F57C00-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1517-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1517-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1517-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1517-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1517-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1517-AFB42B-nodesc-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1517-AFB42B-nodesc-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1517-AFB42B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1517-AFB42B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1517-AFB42B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1517-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1517-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1517-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1517-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1517-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-01579B-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1534-01579B-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1534-01579B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-01579B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-01579B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1534-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1534-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1534-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1534-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-AFB42B-nodesc-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1534-AFB42B-nodesc-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1534-AFB42B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-AFB42B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-AFB42B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1534-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1534-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1534-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1534-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1534-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-01579B-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-01579B-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-01579B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-01579B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-01579B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-01579B-nodesc-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1577-01579B-nodesc-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1577-01579B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-01579B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-01579B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1577-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1577-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-AFB42B-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-AFB42B-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-AFB42B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-AFB42B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-AFB42B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-AFB42B-nodesc-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1577-AFB42B-nodesc-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1577-AFB42B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-AFB42B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-AFB42B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1577-F57C00-normal">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1577-F57C00-highlight">
+      <IconStyle>
+        <color>ff007cf5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1577-F57C00">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1577-F57C00-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1577-F57C00-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1684-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1684-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1684-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1684-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1684-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1684-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1684-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1684-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1684-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1684-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1684-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1684-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1684-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1684-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1684-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1686-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1686-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1686-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1686-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1686-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1686-AFB42B-nodesc-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1686-AFB42B-nodesc-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1686-AFB42B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1686-AFB42B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1686-AFB42B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1686-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1686-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1686-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1686-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1686-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1882-01579B-nodesc-normal">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1882-01579B-nodesc-highlight">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1882-01579B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1882-01579B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1882-01579B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1882-673AB7-nodesc-normal">
+      <IconStyle>
+        <color>ffb73a67</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1882-673AB7-nodesc-highlight">
+      <IconStyle>
+        <color>ffb73a67</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1882-673AB7-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1882-673AB7-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1882-673AB7-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1882-880E4F-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1882-880E4F-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1882-880E4F">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1882-880E4F-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1882-880E4F-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1882-880E4F-nodesc-normal">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1882-880E4F-nodesc-highlight">
+      <IconStyle>
+        <color>ff4f0e88</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1882-880E4F-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1882-880E4F-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1882-880E4F-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1882-AFB42B-nodesc-normal">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1882-AFB42B-nodesc-highlight">
+      <IconStyle>
+        <color>ff2bb4af</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1882-AFB42B-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1882-AFB42B-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1882-AFB42B-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1882-BDBDBD-normal">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1882-BDBDBD-highlight">
+      <IconStyle>
+        <color>ffbdbdbd</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1882-BDBDBD">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1882-BDBDBD-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1882-BDBDBD-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="line-AFB42B-2356-normal">
+      <LineStyle>
+        <color>ff2bb4af</color>
+        <width>2.356</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-AFB42B-2356-highlight">
+      <LineStyle>
+        <color>ff2bb4af</color>
+        <width>3.534</width>
+      </LineStyle>
+    </Style>
+    <StyleMap id="line-AFB42B-2356">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-AFB42B-2356-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-AFB42B-2356-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Food Spots</name>
+      <Placemark>
+        <name>.Cathédrale Restaurant</name>
+        <description><![CDATA[This is the fanciest restaurant I have been to. I don't ever go to places like this but my date took me here and it was amazing. The ceiling, overlooking the kitchen, the bread, the music, the lobster pasta, and the lamb chops. All of it was fantastic. It is on the price-er side but if you want to be awed you have to go here.]]></description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9891975,40.7315339,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.99 Favor Taste</name>
+        <description><![CDATA[hot pot & korean bbq. eat free on your birthday<br>Summer 2025 - AYCE for a reasonable price. Very good for the city. This is one of the most popular places to get hotpot in the city. It has great quality food for AYCE]]></description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.992583,40.717524,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Buddakan</name>
+        <description><![CDATA[I went here for a date. The scenery is pretty cool but the food tasted like Chinese take out. I wouldn't come here again but it was nice to see.]]></description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0049692,40.7423312,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lillie's Victorian Establishment]]></name>
+        <description>Both restaurant and cafe to get brunch or tea</description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9856299,40.761619,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lillie's Victorian Establishment]]></name>
+        <description>Both restaurant and cafe to get brunch or tea</description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9912557,40.7376761,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lafayette Grand Café & Bakery]]></name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9937017,40.7275934,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Yunnan Rice Noodle House</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9976831,40.7151849,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Hell's Kitchen]]></name>
+        <description>good seafood</description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9918181,40.7637581,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shirokuro</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9886731,40.727587,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>NOMO Kitchen</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.000234,40.7198649,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Two Hands</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9956844,40.7262603,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Crab House NYC</name>
+        <description>$90 all you can eat not including lobster</description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9697649,40.7596,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tavern On the Green</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9776896,40.7722597,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sake No Hana</name>
+        <description>6-9pm daily $20 dinner. 1 cocktail, 1 entree</description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9941528,40.719125,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LOULOU</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9999945,40.7426189,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Short Stories</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9913549,40.7266592,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Menkoi Sato</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0016198,40.7317786,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Grande Boucherie</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9808411,40.7626274,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Crane Club</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0075256,40.7434185,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Legasea Bar & Grill]]></name>
+        <description>$55 unlimited steak and fries only Sundays and Mondays</description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9893668,40.7524572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Balthazar</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9982298,40.722668,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Soothr</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9873417,40.7323017,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Birria LES</name>
+        <description>A bunch of birria variations. An interesting one is birria ramen </description>
+        <styleUrl>#icon-1577-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9871106,40.7196344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Greens on The Rooftop at Pier 17</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0017925,40.7057717,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aqua Boil</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9885489,40.7637639,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LaoJie Hotpot Manhattan | 老街火锅 | 曼哈顿火锅</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9949923,40.7176193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BCD Tofu House</name>
+        <styleUrl>#icon-1577-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9860578,40.747547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Woo Woo</name>
+        <description>A very cool speakeasy</description>
+        <styleUrl>#icon-1517-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9872658,40.7600765,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dante NYC</name>
+        <description>there is brunch too</description>
+        <styleUrl>#icon-1517-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0016444,40.7288417,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>La Caverna</name>
+        <description>Bar that looks like a cave</description>
+        <styleUrl>#icon-1517-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9871821,40.719814,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Chai Spot</name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.996157,40.719458,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lillie's Victorian Establishment]]></name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9911216,40.7376883,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Lillie's Victorian Establishment]]></name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9856299,40.7615215,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Slate Cafe NoMad</name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9846013,40.7453125,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Mandarin</name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9947039,40.7123785,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Spring Cafe Aspen</name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9949573,40.7286496,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MUD SPOT aka MUD</name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9866336,40.7291106,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ladurée</name>
+        <description>Go in April when the flower bloom. Book in advance at this time</description>
+        <styleUrl>#icon-1534-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0025064,40.7243143,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Georgie’s Cafe & Bar]]></name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.986421,40.7170738,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Book Club</name>
+        <description>you can buy books as well</description>
+        <styleUrl>#icon-1534-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.983206,40.723004,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Jack's Wife Freda]]></name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9974602,40.7221696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Remi43 Flower & Coffee]]></name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9713282,40.7506224,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[The Butcher's Daughter]]></name>
+        <styleUrl>#icon-1534-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9947071,40.7206739,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Nenes Deli Taqueria</name>
+        <description>This is a deli known for their birria tacos. Ever since I found it I come here monthly. There is a counter that you can sit at but I would just recommend ordering it to eat at the nearby park or wherever.</description>
+        <styleUrl>#icon-1577-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9277844,40.7001628,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Time Out Market New York</name>
+        <styleUrl>#icon-1577-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9921457,40.7034205,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Desert 5 Spot</name>
+        <styleUrl>#icon-1517-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9584215,40.7216857,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>XI YUE HUI HOT POT</name>
+        <styleUrl>#icon-1577-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0112831,40.6325948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Level Restaurant & Bar]]></name>
+        <styleUrl>#icon-1577-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9601827,40.5887272,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Crab House Brooklyn</name>
+        <description>$90 all you can eat not including lobster</description>
+        <styleUrl>#icon-1577-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9805236,40.5759385,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>99 Favor Taste</name>
+        <description><![CDATA[hot pot & korean bbq. eat free on your birthday]]></description>
+        <styleUrl>#icon-1577-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -74.011606,40.635497,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>LE DOGGIE COOL</name>
+        <styleUrl>#icon-1577-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.960431,40.719221,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PPL</name>
+        <styleUrl>#icon-1534-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9584611,40.7128552,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.The Sweet Sap</name>
+        <description><![CDATA[I've been here once. The scenery is beautiful when you can sit outside in nice weather. It's a Korean American restaurant. The food here is great. Nothing out of the ordinary. It's just a nice restaurant to eat out especially with the scenery.]]></description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7916313,40.758107,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Mad For Chicken Astoria</name>
+        <description><![CDATA[I've been here a couple times. From all the mad for chickens I've been too this one has the slowest/worst service. It's still great and they were never rude but if I compare it to the  other spots this one isn't the best. Just like any other mad for chicken the food here is great. The tenders or wings with soy garlic sauce are just to die for and the bulgogi bowl is great. Just to warn the mac and cheese is truly nothing special but other than that there are a bunch of good options.]]></description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9171547,40.7646863,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Mad for Chicken Flushing</name>
+        <description>I went to this specific mad for chicken place only once. Just like any other mad for chicken the food here is great. The tenders or wings with soy garlic sauce are just to die for and the bulgogi bowl is great. Just to warn the mac and cheese is truly nothing special but other than that there are a bunch of good options.</description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.807779,40.7633977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Mad For Chicken Forest Hills</name>
+        <description>This is my favorite mad for chicken restaurant. I just love forest hills and something about this specific location just feels more homey. Just like any other mad for chicken the food here is great. The tenders or wings with soy garlic sauce are just to die for and the bulgogi bowl is great. Just to warn the mac and cheese is truly nothing special but other than that there are a bunch of good options.</description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8433536,40.7198029,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Happy Lamb Hot Pot</name>
+        <description><![CDATA[I went to this place as my first hot pot. I don't have much to compare it to however I will say it was great. The angus beef and lamb were my favorite. The only thing that I didn't like about this place was this high pitched screeching noise but the person I was with didn't hear that so that really could've just been me]]></description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.828995,40.762194,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.T-swirl Crepe - Forest Hills</name>
+        <description>T-swirl has some branches NYC. There crepes are great. Personally nothing can beat Eastern European crepes but none the less these are great. I typically get banana, strawberry, and Nutella. There are sweet and savory options</description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8461548,40.7208543,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.H Crab</name>
+        <description><![CDATA[MAY 11, 2024 - This restaurant is small but its really pretty. Great seafood spot. I went with my friend. We ordered Combo A which is 1/2 snow crab, 1/2 black mussels, and 1/2 shrimp with the non-spicy garlic butter sauce. All three were great. We also ordered the crab rangoon and the lobster pasta. It was my first time tryign the rangoon and personally I didn't like it much. Too creamy for me but my friend loved it. We got full and never ate the pasta. The only thing that I am not a fan of about this place is the service. They were rude. Not anything that wouldn't make me go back but all their emotions were shown on their face.]]></description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7953624,40.7732052,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.La Nueva Bakery</name>
+        <description><![CDATA[I've been to this bakery once and tried the chicken empanadas. They were really good and reminded me of the bosnian food: burek. If your in jackson heights looking for a quick but good bite go here. I've also heard that the spinach, beef, and cheese empanadas are good too.]]></description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.880279,40.750035,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Prince Tea House</name>
+        <description><![CDATA[Prince Tea house has multiple locations. I love this location the most. It's small so it feels homey. The location is just so beautiful; right in front of station square. The service is great and the tea and food is better than great. My go to is to get the cold passion fruit tea and the purple yam souffle. The Takoyaki is also good there.]]></description>
+        <styleUrl>#icon-1534-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8455429,40.7193235,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Catta Cafe</name>
+        <description><![CDATA[This is a great cafe to study. Every time I went there aren't many people and they haven't kicked me out. The food and drinks are expensive but it is good. Family run]]></description>
+        <styleUrl>#icon-1534-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.88129,40.7016919,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[.Mara's Ice Cream Parlor]]></name>
+        <description>This is a pretty popular place. I go here specifically for the Italian ice but the ice cream is great too. Now have I tasted better Italian ice ? Yes, but this once is also great. They give you a lot for the price your paying. </description>
+        <styleUrl>#icon-1534-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8159878,40.5863586,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rockaway Beach Surf Club</name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8122001,40.5889727,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mad For Chicken Bayside</name>
+        <description>Never been to this specific mad for chicken. However with good judgement from the other locations I will say this. Just like any other mad for chicken the food here is great. The tenders or wings with soy garlic sauce are just to die for and the bulgogi bowl is great. Just to warn the mac and cheese is truly nothing special but other than that there are a bunch of good options.</description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7719792,40.7650399,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mad for Chicken Sunnyside</name>
+        <description>Never been to this specific mad for chicken. However with good judgement from the other locations I will say this. Just like any other mad for chicken the food here is great. The tenders or wings with soy garlic sauce are just to die for and the bulgogi bowl is great. Just to warn the mac and cheese is truly nothing special but other than that there are a bunch of good options.</description>
+        <styleUrl>#icon-1577-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9208024,40.7431133,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>RIPPERS</name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8108278,40.5846394,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[The Monster Crab all you can eat seafood & Bar]]></name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7785058,40.7788163,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sarajevo Grill</name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.921899,40.7570174,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[KPOT Korean BBQ & Hot Pot]]></name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8383132,40.6545261,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vida NYC</name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9154097,40.7631528,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GAN-HOO BBQ</name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8316475,40.7612869,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Aloha Krab Cajun Seafood & Bar]]></name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.761087,40.720951,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Iron Age Korean Steakhouse</name>
+        <styleUrl>#icon-1577-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8640686,40.7336082,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nonnas of the World</name>
+        <description><![CDATA[Grandmas from all over the world come to make food. Menu changes every week. Cash only and you have to make a reservation. <br>Only operates Friday, Saturday, and Sunday at 2:30pm, 5:30pm, and 7:30]]></description>
+        <styleUrl>#icon-1577-F57C00</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0773315,40.6420631,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Shopping</name>
+      <Placemark>
+        <name><![CDATA[.Barnes & Noble]]></name>
+        <description><![CDATA[This is the biggest Barnes & Nobles in the world. I love buying books here and just sitting on the floor reading.]]></description>
+        <styleUrl>#icon-1684-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9897209,40.7369679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Salvation Army Thrift Store New York, NY</name>
+        <styleUrl>#icon-1686-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9992614,40.743685,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pippin Vintage Jewelry</name>
+        <styleUrl>#icon-1684-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9960954,40.7393978,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Happy Socks</name>
+        <styleUrl>#icon-1684-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0009562,40.7259574,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Drama Book Shop</name>
+        <styleUrl>#icon-1684-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9908015,40.7549611,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Thrift Lab</name>
+        <styleUrl>#icon-1686-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9589895,40.7299565,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>10 ft Single by Stella Dallas</name>
+        <styleUrl>#icon-1686-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9535337,40.7144459,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Beacon's Closet]]></name>
+        <styleUrl>#icon-1686-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9525832,40.7236258,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Activities</name>
+      <Placemark>
+        <name>.Pier 35</name>
+        <description><![CDATA[FEBRUARY 20, 2023 - Pier 35 is good in theory. The swings there are the best part of course but its hard to actually get on the swings because everyone wants to be there. I went once and then never again. It was nice to see but it wasn't anything crazy.  ]]></description>
+        <styleUrl>#icon-1882-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9884141,40.7094517,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.The High Line</name>
+        <description><![CDATA[I love the highline. It used to be where trains passed by but they've made it into a garden walkway. It such a nice place to walk and every place to sit is relaxing. Get some take out on a nice day and just relax here.]]></description>
+        <styleUrl>#icon-1882-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0047649,40.7479925,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>6BC Botanical Garden</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9807078,40.7238154,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Battery</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0153603,40.7029312,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ford Foundation Building</name>
+        <description>garden to view</description>
+        <styleUrl>#icon-1882-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9711624,40.7497953,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rockefeller Park</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0167609,40.716258,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Septuagesimo Uno</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9843342,40.7786282,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Greenacre Park</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9692841,40.7562408,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Randalls and Wards Islands</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9212858,40.7932271,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Little Island</name>
+        <styleUrl>#icon-1882-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0100005,40.7420869,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.The Rose Main Reading Room</name>
+        <description>Summer 2026 - I went to study here, naturally. A lot of young people. The architecture was of course beautiful and when you need a break you can go outside to sit on the steps</description>
+        <styleUrl>#icon-1501-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9822317,40.7531448,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>American Museum of Natural History</name>
+        <description>There is a free study spot in the museum called the reading room. If you are a new york city resident they will give you a free ticket to go in that room. It is only open Monday-Friday</description>
+        <styleUrl>#icon-1501-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9739882,40.7813241,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Jefferson Market Library</name>
+        <description>one of a kind, interesting architecture for a library</description>
+        <styleUrl>#icon-1501-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9992165,40.7345909,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>citizenM New York Bowery hotel</name>
+        <styleUrl>#icon-1501-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9934843,40.7207157,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Central Park</name>
+        <description><![CDATA[You can't go wrong with central park. Just take a walk anywhere and explore. <br>Although a little pricy you can rent a row boat in the park on a nice day. Good date experience]]></description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9655834,40.7825547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.ARTECHOUSE NYC</name>
+        <description><![CDATA[This is in my top 3 places to go to in NYC. It's a show projection, innovative art mixed with technology. They have exhibits a couple times a year and I love it each time I go there. Very trippy. You just have to see it for yourself.]]></description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0065704,40.7426002,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Dharma Drum Meditation Center</name>
+        <description>Summer 2026 - it was a great experience and my first real time meditating. The people there are very sweet but it was incredibly difficult due to the nature of the practice. Would definitely go again</description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9926056,40.7450796,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Meow Parlour - eat too</name>
+        <description><![CDATA[This place is very cute. The cats were all really friendly. It's a cat cafe so the explanation is in the name. I didn't try any of the food and drinks so I do not know if that was any good but, at least for me, there is no point. The point is to interact with the dogs]]></description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9902572,40.715606,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Color Factory - NYC Interactive Art Museum</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0053337,40.725773,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Uncommons</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9987065,40.7294104,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Top of The Rock</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9794087,40.7593495,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Drawing Room</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9940185,40.7493803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SeaGlass Carousel</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0150019,40.7021532,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Edge</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0009744,40.7541236,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharks Pool Club</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9941366,40.7122198,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Roosevelt Island Tramway</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9641664,40.7612789,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Comedy Cellar</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0005639,40.7302002,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bleecker Street</name>
+        <description>this whole street is known for music. jazz bars</description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0011081,40.72913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>woof welless</name>
+        <description>https://woofwellnessnyc.com</description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9858366,40.745442,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Olfactory NYC</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9946282,40.7240664,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SPYSCAPE</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9837269,40.7652697,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Space Ping Pong Sports Bar & Lounge | Koreatown NYC]]></name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.986913,40.7475891,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>OMEscape New York Real Life Escape Room Game</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.992712,40.755417,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>IPIC Theaters</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0034177,40.7067518,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bowlero Times Square</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.987206,40.757675,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Game of 1000 Boxes</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9912442,40.7535077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PanIQ Escape Room NYC – Midtown</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.987351,40.748168,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharks Pool: Rock Center</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9802118,40.7592389,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dharma Yoga Center</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9918092,40.7432016,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>INTER_IAM</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0023269,40.7194384,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mercer Labs</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0105948,40.7104778,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Break Bar</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9953313,40.7542853,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Wrecking Club</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9953302,40.7542803,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The SuperReal Experience</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0137405,40.7057266,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Happy Medium</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9945523,40.7119003,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Puppy Sphere</name>
+        <description>https://thepuppysphere.com/</description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9914103,40.7339462,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cellar Dog</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0032027,40.7336448,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Regal Times Square</name>
+        <description>4DX movie experience</description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9889526,40.7572402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Humming Puppy Yoga Flatiron</name>
+        <styleUrl>#icon-1511-880E4F-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9934249,40.7434918,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Lavaux</name>
+        <description>A wine place. Every Tuesday there is an event where you write notes to other people sitting at different tables. </description>
+        <styleUrl>#icon-1511-880E4F</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0053442,40.7383739,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pebble Beach</name>
+        <styleUrl>#icon-1882-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9905712,40.7043517,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Empire Fulton Ferry</name>
+        <styleUrl>#icon-1882-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9932122,40.7042545,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>North 5th Street Pier and Park</name>
+        <styleUrl>#icon-1882-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9641344,40.7202338,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1 Hotel Brooklyn Bridge</name>
+        <description>Study place/work place/sit around</description>
+        <styleUrl>#icon-1501-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.995487,40.702363,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Masstransiscope</name>
+        <description>a zoetrope in the subway of B or Q</description>
+        <styleUrl>#line-AFB42B-2356</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            -73.9815957,40.690125,0
+            -73.9948136,40.7150462,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>.New York Aquarium</name>
+        <description>OCTOBER 28, 2023 - In all honesty I find this place overrated. Nothing special and there are far more cooler aquariums where you can actually do more things. Too expensive for what there offering.</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9760224,40.5746696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.MetroRock Bushwick</name>
+        <description><![CDATA[I like this climbing gym because it has events. However the one event I did go to did not live up to my expectations. It was supposed to be a drag show but they start maybe 2 hours late and there weren't that many people. The staff were nice and it is a decent place to rock climb but I think it is better off to go to Brooklyn boulders]]></description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9203297,40.7080609,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[.Sip & Play]]></name>
+        <description><![CDATA[OCTOBER 31, 2023 - It's a boardgame cafe. I went here as a date which I would recommend. Great way to break the ice. On top of that its just fun to go with friends. The main point of this place is to play boards and cards of course so the food there is alright.]]></description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9862588,40.6676078,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brooklyn Botanic Garden</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9644696,40.6685798,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bathhouse Williamsburg</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9575054,40.7205873,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Area53 - Adventure Park</name>
+        <description>thursday special </description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9235501,40.7124414,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brooklyn Charm</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9505124,40.7235195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Area53 - Indoor Paintball</name>
+        <description>thursday special </description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.922691,40.7126383,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Area53 - Laser Tag</name>
+        <description>thursday special </description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9845521,40.7026519,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Brooklyn Cat Cafe</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9964344,40.6952086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>The Ripped Bodice</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9810057,40.6760881,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>BILLIARD 728</name>
+        <description>arcade, billiards, ping pong</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0116853,40.6357014,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharks Pool Club</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9622434,40.7146906,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sharks Pool: Bushwick</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9235483,40.7104895,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Blazing Saddles Bike Rentals & Tours]]></name>
+        <description><![CDATA[bikes, surrey, pedal cars<br>1-hour free cruiser bike rental between 9 AM to 12 PM ]]></description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0194814,40.6916299,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shipwrecked</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0012257,40.6708985,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hudson Table Brooklyn</name>
+        <description>food experience</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9485898,40.7169283,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Puppy Sphere</name>
+        <description>75 Stewart Ave, Unit 204, Brooklyn, NY 11237</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.925847,40.7085711,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Beat The Bomb Brooklyn</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9838659,40.7030771,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Jane's Carousel]]></name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9923885,40.70445,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PingPod</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9649863,40.7105823,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VITAL Climbing Gym - Brooklyn</name>
+        <description>Rock climbing with rooftop access for boudlering</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9547756,40.7227169,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Abandoned Buildings</name>
+        <description>Explore the abandoned buildings all over the island</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -74.01923,40.6887036,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Slide Hill Playground</name>
+        <description>Huge outdoor slide</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0235021,40.6861107,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hammock Grove</name>
+        <description>just a bunch of hammocks in the park you can relax on</description>
+        <styleUrl>#icon-1511-AFB42B</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0204742,40.6887049,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brooklyn Badminton Center</name>
+        <styleUrl>#icon-1511-AFB42B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9207958,40.7133292,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pat Dolan Trail</name>
+        <styleUrl>#icon-1882-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8358712,40.721827,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Queens Public Library at Hunters Point</name>
+        <styleUrl>#icon-1501-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9580667,40.7453222,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Yoga Agora</name>
+        <description><![CDATA[This is my all time favorite yoga place. Not just because it is in the best part of NYC in my opinion, Astoria, but also because the vibe is amazing, the instructors are wonderful and it's only $10 a session and they have a donation based class once a day. ]]></description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9237786,40.7610102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.YUG Wellness</name>
+        <description><![CDATA[As for right now I've only been here once. The place was very clean and it had a nice vibe to it. The instructor which I believe her name was Kasey gave great instructors and one on one support. From what I can remember the price is cheaper than most yoga places anywhere in the city. ]]></description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9085394,40.7717134,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.World Ice Arena</name>
+        <description><![CDATA[I've been here once for ice skating. In my opinion its the best place to ice skate in NYC. It's cheap and not overly crowded. Yes the scenery may not be like the Rockefeller center but if you just want a good time ice skating it's here.]]></description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8374802,40.7516878,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Museum of the Moving Image</name>
+        <description>make a video book where you flip through the pages and it looks like a film</description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9239496,40.7563454,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.PingPod</name>
+        <description>I have so much fun when I go here. This is one of the cheapest PingPod places in NYC. The place is clean and the people that play here were nice and never gave issues. Just a fun way to spend the time away.</description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9155361,40.7634761,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Rockaway Beach</name>
+        <description>I absolutely love the beach so even though I grew up in NYC I was always here. Compared to the other beaches in Queens and a little more towards the East this one is most accessible. Jones beach to the East is a great beach too however to go you should take a car. Rockaway also has many places you can go to to grab a bite or some ice cream/Italian ice. You can swim and surf in the ocean. Many people come here to play volleyball on the beach. There is a skatepark near as well.</description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.815266,40.5832419,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>.Sharks Pool Club</name>
+        <description><![CDATA[I love this place. You get your own private pool table and room. Bring in any food and drinks and you don't have to worry about anyone bothering you. Introverts dream if they do want to go out with a friend but not interact with anyone else because literally no one works there. There are no workers. Everything is self serve.]]></description>
+        <styleUrl>#icon-1511-01579B</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9208587,40.7563974,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GuiFei Spa 贵妃头疗馆</name>
+        <styleUrl>#icon-1511-01579B-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8279727,40.7624886,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Charlotte Brontë</name>
+        <styleUrl>#icon-1882-673AB7-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9224837,40.8810127,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fort Tryon Park</name>
+        <styleUrl>#icon-1882-673AB7-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9312995,40.8625608,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nonnas of the World</name>
+        <description>Cooking class with grandmas from 11:30am - 2pm Friday, Saturday, or Sunday</description>
+        <styleUrl>#icon-1511-F57C00</styleUrl>
+        <Point>
+          <coordinates>
+            -74.0776212,40.6419044,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>SYMBOL MEANINGS</name>
+      <Placemark>
+        <name>Restaurants</name>
+        <description>This symbol is for restaurants.</description>
+        <styleUrl>#icon-1577-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.9289828,40.4483436,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bar/club</name>
+        <description>This symbol is just for bars, clubs, and night life</description>
+        <styleUrl>#icon-1517-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8190809,40.4475754,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cafe/bakery/treats
+</name>
+        <description>This symbol is for places to get drinks, small meals, treats</description>
+        <styleUrl>#icon-1534-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.8730634,40.4475746,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Thrifting</name>
+        <description>This symbol is for thrifting only</description>
+        <styleUrl>#icon-1686-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.7597685,40.4460071,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Shopping</name>
+        <description>This symbol is for shopping that does not include grocery shopping</description>
+        <styleUrl>#icon-1684-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.6966089,40.4460086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parks</name>
+        <description>This symbol is for parks</description>
+        <styleUrl>#icon-1882-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.6234278,40.4462553,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Study/Working/Sitting Spots</name>
+        <description><![CDATA[Places that aren't parks, places to eat, or activities]]></description>
+        <styleUrl>#icon-1501-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.5580535,40.4470314,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Non-nature related activites</name>
+        <description>This symbol is for places that are non-nature related. Like escape rooms, trampoline parks, go karting</description>
+        <styleUrl>#icon-1511-BDBDBD</styleUrl>
+        <Point>
+          <coordinates>
+            -73.4888413,40.4462534,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

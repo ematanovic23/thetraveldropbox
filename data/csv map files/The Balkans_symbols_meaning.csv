@@ -1,0 +1,16 @@
+﻿activity,activity_num,description
+Buying food,1578,This symbol is for places to buy groceries. This won't include supermarkets. Places like a farm or a farmers market will be here
+Restaurants,1577,This symbol is for restaurants.
+Cafe/bakery/treats,1534,"This symbol is for places to get drinks, small meals, treats"
+Hiking,1596,This symbol is just for a place the ONLY has hiking
+Swimming,1701,This symbol is just for a place the ONLY has swimming
+Skiing/snowbaording,1688,This symbol is for a place that ONLY has skiing/snowboarding
+Nature related activities,1634,"This symbol is for places that are nature related that aren't hiking, swimming, or skiing/snowboarding AND/OR have multiple nature related activates"
+Nature related activity,1720,"One nature related activity that isn't swimming, hiking, or skiing/snowboarding"
+Non-nature related activites,1511,"This symbol is for places that are non-nature related. Like escape rooms, trampoline parks, go karting"
+Town,1547,This symbol is to represent a town or a large area with surrounding towns like lakes
+Shopping,1684,This symbol is for shopping that does not include grocery shopping
+Hotels/Airbnb,1602,"This symbol is just for hotels, Airbnb's, lodging, cabins, and glamping. However if there is one of these and camping you will have to look in the camping and others symbol"
+Hostels,1559,This symbol its just for hostels
+Trailersites,1538,This symbol is just for places you can park you van/RV. However if this place includes camping it will be under the camping and other symbol
+Campsites and extra,1765,"This symbol is for camping with tents or glamping. If this place includes more than camping like cabins, and trailer sites it will be under this symbol"
