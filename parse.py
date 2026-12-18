@@ -3,6 +3,10 @@ import re
 import pandas as pd
 from pathlib import Path
 
+# Create the folder that will hold all parsed CSV files.
+output_folder = Path("data") / "parse files"
+output_folder.mkdir(parents=True, exist_ok=True)
+
 # Function to parse a KML file and extract relevant data into CSV files
 def parse_kml_file(kml_file):
     tree = ET.parse(kml_file) # taking the kml file and making it into data that python can read and manipulate which is an ElementTree
@@ -110,12 +114,23 @@ def parse_kml_file(kml_file):
     # Saving the data to csv files for future use
     doc_name = Path(kml_file).stem
     if symbols_meaning_folder:
-        pd.DataFrame(symbols_meaning_folder).to_csv(f"data/parse files/{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(symbols_meaning_folder).to_csv(output_folder / f"{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
     if pins_folder:
-        pd.DataFrame(pins_folder).to_csv(f"data/parse files/{doc_name}_pins.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(pins_folder).to_csv(output_folder / f"{doc_name}_pins.csv", index=False, encoding="utf-8-sig")
     if lines_folder:
-        pd.DataFrame(lines_folder).to_csv(f"data/parse files/{doc_name}_lines.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(lines_folder).to_csv(output_folder / f"{doc_name}_lines.csv", index=False, encoding="utf-8-sig")
 
-# looping over all kml files to create csv files using the parse_kml_file function
+    return len(pins_folder), len(lines_folder)
+
+
+# looping over all kml files to create csv files using the parse_kml_file function and getting the overall amount of pins and lines to check against the combine.py file
+total_pins = 0
+total_lines = 0
+
 for kml_file in Path("data/kml map files").glob("*.kml"):
-    parse_kml_file(kml_file)
+    pin_count, line_count = parse_kml_file(kml_file)
+    total_pins += pin_count
+    total_lines += line_count
+
+print(f"Total pins: {total_pins}")
+print(f"Total lines: {total_lines}")
