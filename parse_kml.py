@@ -4,11 +4,11 @@ import pandas as pd
 from pathlib import Path
 
 # Function to parse a KML file and extract relevant data into CSV files
-def parse_kml_file(kml_file_path):
-    tree = ET.parse(kml_file_path) # taking the kml file and making it into data that python can read and manipulate which is an ElementTree
+def parse_kml_file(kml_file):
+    tree = ET.parse(kml_file) # taking the kml file and making it into data that python can read and manipulate which is an ElementTree
 
     # This following code is to fix unique circumstances within the KML files that require different handling for the data to be parsed correctly
-    source_name = Path(kml_file_path).stem.casefold() # takes the name of the kml file. .stem removes the file extension and .casefold() makes it lowercase for consistency
+    source_name = Path(kml_file).stem.casefold() # takes the name of the kml file. .stem removes the file extension and .casefold() makes it lowercase for consistency
     include_region_name = source_name in {"united states", "canada"}
     include_category_name = source_name == "new york city"
     number_field = (
@@ -71,7 +71,7 @@ def parse_kml_file(kml_file_path):
             # if statement to check if the placemark is a line or else a pin. If it is a line, we will get the coordinates and store them in the lines_folder list. If it is a pin, we will get the latitude and longitude and store them in the pins_folder list.
             if placemark.find('kml:Point', kml_ns) is None:
                 color_num = placemark.find('kml:styleUrl', kml_ns).text.split("-")[1]
-                coordinates = re.sub(r'0\s+', '', placemark.find('.//kml:LineString/kml:coordinates', kml_ns).text).strip()
+                coordinates = re.sub(r'0\s+', ' ', placemark.find('.//kml:LineString/kml:coordinates', kml_ns).text).strip()
                 row = {"source_name": source_name,
                        **countries_field,
                         **region_field,
@@ -108,7 +108,7 @@ def parse_kml_file(kml_file_path):
     print(f"Number of lines in {source_name}: {pd.DataFrame(lines_folder).shape[0]}")
 
     # Saving the data to csv files for future use
-    doc_name = Path(kml_file_path).stem
+    doc_name = Path(kml_file).stem
     if symbols_meaning_folder:
         pd.DataFrame(symbols_meaning_folder).to_csv(f"data/csv map files/{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
     if pins_folder:
