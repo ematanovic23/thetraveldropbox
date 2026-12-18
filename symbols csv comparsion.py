@@ -24,7 +24,7 @@ for file_path in folder.glob("*_symbols_meaning.csv"):
             differences.append(f"MISSING: {row['activity']}")
         else:
             differences += [
-                f"{column}: {row[column]!r} -> {rows[number][column]!r}"
+                f"{column}: {row[column]!r} ---> {rows[number][column]!r}"
                 for column in row
                 if row[column] != rows[number][column]
             ]
