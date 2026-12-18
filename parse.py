@@ -110,11 +110,11 @@ def parse_kml_file(kml_file):
     # Saving the data to csv files for future use
     doc_name = Path(kml_file).stem
     if symbols_meaning_folder:
-        pd.DataFrame(symbols_meaning_folder).to_csv(f"data/csv map files/{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(symbols_meaning_folder).to_csv(f"data/parse/{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
     if pins_folder:
-        pd.DataFrame(pins_folder).to_csv(f"data/csv map files/{doc_name}_pins.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(pins_folder).to_csv(f"data/parse/{doc_name}_pins.csv", index=False, encoding="utf-8-sig")
     if lines_folder:
-        pd.DataFrame(lines_folder).to_csv(f"data/csv map files/{doc_name}_lines.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(lines_folder).to_csv(f"data/parse/{doc_name}_lines.csv", index=False, encoding="utf-8-sig")
 
 # looping over all kml files to create csv files using the parse_kml_file function
 for kml_file in Path("data/kml map files").glob("*.kml"):
