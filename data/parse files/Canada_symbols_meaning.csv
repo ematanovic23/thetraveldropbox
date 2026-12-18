@@ -1,7 +1,7 @@
 ﻿activity,activity_num,description
 Buying food,1578,This symbol is for places to buy groceries. This won't include supermarkets. Places like a farm or a farmers market will be here
 Restaurants,1577,This symbol is for restaurants.
-Cafe/bakery,1534,"This symbol is for places to get drinks, small meals, treats"
+Cafe/bakery/treats,1534,"This symbol is for places to get drinks, small meals, treats"
 Hiking,1596,This symbol is just for a place the ONLY has hiking
 Swimming,1701,This symbol is just for a place the ONLY has swimming
 Skiing/snowbaording,1688,This symbol is for a place that ONLY has skiing/snowboarding

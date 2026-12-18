@@ -2254,7 +2254,7 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Cafe/bakery</name>
+        <name>Cafe/bakery/treats</name>
         <description>This symbol is for places to get drinks, small meals, treats</description>
         <styleUrl>#icon-1534-BDBDBD</styleUrl>
         <Point>

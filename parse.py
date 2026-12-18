@@ -43,7 +43,7 @@ def parse_kml_file(kml_file):
         placemarks = folder.findall('kml:Placemark', kml_ns) # getting all the placemarks in the folder to loop through them and get their data
 
         # Seperating the SYMBOLS MEANING folder from the rest of the folders for future SQL use
-        if folder_name == "SYMBOLS MEANING":
+        if folder_name in {"SYMBOLS MEANING", "SYMBOL MEANINGS"}:
             #looping through each placemark in the SYMBOLS MEANING folder and getting the name, activity number, and description to put it to the symbols_meaning_folder list
             for placemark in placemarks:
                 activity_name = placemark.find('kml:name', kml_ns).text.strip()
@@ -110,11 +110,11 @@ def parse_kml_file(kml_file):
     # Saving the data to csv files for future use
     doc_name = Path(kml_file).stem
     if symbols_meaning_folder:
-        pd.DataFrame(symbols_meaning_folder).to_csv(f"data/parse/{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(symbols_meaning_folder).to_csv(f"data/parse files/{doc_name}_symbols_meaning.csv", index=False, encoding="utf-8-sig")
     if pins_folder:
-        pd.DataFrame(pins_folder).to_csv(f"data/parse/{doc_name}_pins.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(pins_folder).to_csv(f"data/parse files/{doc_name}_pins.csv", index=False, encoding="utf-8-sig")
     if lines_folder:
-        pd.DataFrame(lines_folder).to_csv(f"data/parse/{doc_name}_lines.csv", index=False, encoding="utf-8-sig")
+        pd.DataFrame(lines_folder).to_csv(f"data/parse files/{doc_name}_lines.csv", index=False, encoding="utf-8-sig")
 
 # looping over all kml files to create csv files using the parse_kml_file function
 for kml_file in Path("data/kml map files").glob("*.kml"):
