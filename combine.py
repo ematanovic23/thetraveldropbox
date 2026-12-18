@@ -21,7 +21,7 @@ for file_path in folder.glob("*_symbols_meaning.csv"):
     differences = []
     for number, row in base.items():
         if number not in rows:
-            differences.append(f"Missing: {row['activity']}")
+            differences.append(f"MISSING: {row['activity']}")
         else:
             differences += [
                 f"{column}: {row[column]!r} -> {rows[number][column]!r}"
@@ -30,8 +30,11 @@ for file_path in folder.glob("*_symbols_meaning.csv"):
             ]
     for number, row in rows.items():
         if number not in base:
-            differences.append(f"Added: {row['activity']}")
+            differences.append(f"ADDED: {row['activity']}")
 
     if differences:
-        print(file_path.name)
+        print(f"\n{file_path.name}")
         print("\n".join(f"  {difference}" for difference in differences))
+    else:
+        print(f"\n{file_path.name}")
+        print("  NO DIFFERENCES FOUND")
