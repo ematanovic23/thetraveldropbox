@@ -1,10 +1,11 @@
 import csv
+import shutil
 from pathlib import Path
 
 
 # This folder contains one pins CSV and one lines CSV for each location.
 folder = Path("data/parse files")
-output_folder = Path("data/combined pins and lines")
+output_folder = Path("data/combined")
 output_folder.mkdir(parents=True, exist_ok=True)
 
 # Preferred column order for the combined files. Any other columns are kept
@@ -67,3 +68,15 @@ def stack_csv_files(pattern, output_path, field_order=()):
 stack_csv_files("*_pins.csv", output_folder / "all_pins.csv", PINS_ORDER)
 # *_lines.csv matches every lines file in the folder.
 stack_csv_files("*_lines.csv", output_folder / "all_lines.csv", LINES_ORDER)
+
+# Copy the New York City symbol meanings with their original filename.
+shutil.copy2(
+    folder / "New York City_symbols_meaning.csv",
+    output_folder / "New York City_symbols_meaning.csv",
+)
+
+# Copy the United States symbol meanings under the shared countries filename.
+shutil.copy2(
+    folder / "United States_symbols_meaning.csv",
+    output_folder / "countries_symbols_meaning.csv",
+)
