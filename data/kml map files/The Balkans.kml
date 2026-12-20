@@ -417,46 +417,6 @@
         <styleUrl>#icon-1596-BDBDBD-highlight</styleUrl>
       </Pair>
     </StyleMap>
-    <Style id="icon-1602-AFB42B-nodesc-normal">
-      <IconStyle>
-        <color>ff2bb4af</color>
-        <scale>1</scale>
-        <Icon>
-          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
-        </Icon>
-      </IconStyle>
-      <LabelStyle>
-        <scale>0</scale>
-      </LabelStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
-    </Style>
-    <Style id="icon-1602-AFB42B-nodesc-highlight">
-      <IconStyle>
-        <color>ff2bb4af</color>
-        <scale>1</scale>
-        <Icon>
-          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
-        </Icon>
-      </IconStyle>
-      <LabelStyle>
-        <scale>1</scale>
-      </LabelStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
-    </Style>
-    <StyleMap id="icon-1602-AFB42B-nodesc">
-      <Pair>
-        <key>normal</key>
-        <styleUrl>#icon-1602-AFB42B-nodesc-normal</styleUrl>
-      </Pair>
-      <Pair>
-        <key>highlight</key>
-        <styleUrl>#icon-1602-AFB42B-nodesc-highlight</styleUrl>
-      </Pair>
-    </StyleMap>
     <Style id="icon-1602-BDBDBD-normal">
       <IconStyle>
         <color>ffbdbdbd</color>
@@ -809,7 +769,7 @@
         <styleUrl>#icon-1720-BDBDBD-highlight</styleUrl>
       </Pair>
     </StyleMap>
-    <Style id="icon-1765-AFB42B-nodesc-normal">
+    <Style id="icon-1765-AFB42B-normal">
       <IconStyle>
         <color>ff2bb4af</color>
         <scale>1</scale>
@@ -820,11 +780,8 @@
       <LabelStyle>
         <scale>0</scale>
       </LabelStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
     </Style>
-    <Style id="icon-1765-AFB42B-nodesc-highlight">
+    <Style id="icon-1765-AFB42B-highlight">
       <IconStyle>
         <color>ff2bb4af</color>
         <scale>1</scale>
@@ -835,18 +792,15 @@
       <LabelStyle>
         <scale>1</scale>
       </LabelStyle>
-      <BalloonStyle>
-        <text><![CDATA[<h3>$[name]</h3>]]></text>
-      </BalloonStyle>
     </Style>
-    <StyleMap id="icon-1765-AFB42B-nodesc">
+    <StyleMap id="icon-1765-AFB42B">
       <Pair>
         <key>normal</key>
-        <styleUrl>#icon-1765-AFB42B-nodesc-normal</styleUrl>
+        <styleUrl>#icon-1765-AFB42B-normal</styleUrl>
       </Pair>
       <Pair>
         <key>highlight</key>
-        <styleUrl>#icon-1765-AFB42B-nodesc-highlight</styleUrl>
+        <styleUrl>#icon-1765-AFB42B-highlight</styleUrl>
       </Pair>
     </StyleMap>
     <Style id="icon-1765-BDBDBD-normal">
@@ -1107,15 +1061,6 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Plitvice Lakes National Park</name>
-        <styleUrl>#icon-1602-AFB42B-nodesc</styleUrl>
-        <Point>
-          <coordinates>
-            15.5614131,44.8702631,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Momentum boulder</name>
         <description>rock climbing but they have a pool to catch you not a mat...</description>
         <styleUrl>#icon-1511-AFB42B</styleUrl>
@@ -1127,7 +1072,8 @@
       </Placemark>
       <Placemark>
         <name>Plitvice Lakes National Park</name>
-        <styleUrl>#icon-1765-AFB42B-nodesc</styleUrl>
+        <description>camping and hotel? cabin? idk check had to edit afterwards</description>
+        <styleUrl>#icon-1765-AFB42B</styleUrl>
         <Point>
           <coordinates>
             15.6094767,44.8537137,0
