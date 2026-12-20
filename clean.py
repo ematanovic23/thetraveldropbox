@@ -3,8 +3,10 @@ from pathlib import Path
 
 import pandas as pd
 
+# Used for duplicate pins to determine how close two pins must be to be considered duplicates
 NYC_SOURCE_NAME = "new york city"
-NYC_DUPLICATE_DISTANCE_METERS = 20
+NYC_DUPLICATE_DISTANCE_METERS = 1_000
+OTHER_DUPLICATE_DISTANCE_METERS = 25_000
 
 # Tell Python where to find the CSV files so the next lines can open them.
 data_folder = Path(__file__).resolve().parent / "data" / "combined"
@@ -29,7 +31,7 @@ def mark_period_locations_visited(data: pd.DataFrame) -> None:
 
 
 def add_duplicate_pin_ids(data: pd.DataFrame) -> None:
-    """Group same-name, same-source pins, with a distance check for NYC pins."""
+    """Group same-name pins within the distance allowed for their source."""
     duplicate_ids = pd.Series(pd.NA, index=data.index, dtype="Int64")
     next_duplicate_id = 1
 
@@ -46,21 +48,19 @@ def add_duplicate_pin_ids(data: pd.DataFrame) -> None:
         )
         return 2 * 6_371_000 * asin(sqrt(min(1, haversine)))
 
-    # First group pins by matching location and source names.
+    # First group pins by location and source names, then compare coordinates.
     for (_, source_name), indexes in data.groupby(
         ["location_name", "source_name"], sort=False
     ).groups.items():
-        if str(source_name).casefold() != NYC_SOURCE_NAME:
-            if len(indexes) > 1:
-                duplicate_ids.loc[indexes] = next_duplicate_id
-                next_duplicate_id += 1
-            continue
-
-        # NYC pins need coordinates within 20 meters to share a duplicate ID.
+        max_distance = (
+            NYC_DUPLICATE_DISTANCE_METERS
+            if str(source_name).casefold() == NYC_SOURCE_NAME
+            else OTHER_DUPLICATE_DISTANCE_METERS
+        )
         locations = data.loc[indexes].dropna(subset=["latitude", "longitude"])
         remaining_indexes = locations.index.to_list()
 
-        # Compare each NYC pin to one representative in its name/source group.
+        # Compare each pin to one representative in its name/source group.
         while remaining_indexes:
             representative = remaining_indexes.pop(0)
             nearby_indexes = [
@@ -72,7 +72,7 @@ def add_duplicate_pin_ids(data: pd.DataFrame) -> None:
                     locations.at[index, "latitude"],
                     locations.at[index, "longitude"],
                 )
-                <= NYC_DUPLICATE_DISTANCE_METERS
+                <= max_distance
             ]
 
             if nearby_indexes:
