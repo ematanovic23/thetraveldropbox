@@ -12,8 +12,7 @@ OTHER_DUPLICATE_DISTANCE_METERS = 25_000
 data_folder = Path(__file__).resolve().parent / "data" / "combined"
 
 # Load every row from each combined CSV into its own pandas DataFrame.
-# The utf-8-sig encoding handles the optional byte-order mark at the start
-# of these CSV files.
+# The utf-8-sig encoding handles the optional byte-order mark at the start of these CSV files.
 pins = pd.read_csv(data_folder / "all_pins.csv", encoding="utf-8-sig")
 lines = pd.read_csv(data_folder / "all_lines.csv", encoding="utf-8-sig")
 
@@ -57,15 +56,14 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
             if str(source_name).casefold() == NYC_SOURCE_NAME
             else OTHER_DUPLICATE_DISTANCE_METERS
         )
-        locations = data.loc[indexes].dropna(subset=["latitude", "longitude"])
-        remaining_indexes = locations.index.to_list()
+        locations = data.loc[indexes].index.to_list()
 
         # Compare each pin to one representative in its name/source group.
-        while remaining_indexes:
-            representative = remaining_indexes.pop(0)
+        while locations:
+            representative = locations.pop(0)
             nearby_indexes = [
                 index
-                for index in remaining_indexes
+                for index in locations
                 if distance_meters(
                     locations.at[representative, "latitude"],
                     locations.at[representative, "longitude"],
@@ -74,14 +72,14 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
                 )
                 <= max_distance
             ]
-
             if nearby_indexes:
+                # Assign this pin and all nearby pins to one duplicate group.
                 group_indexes = [representative] + nearby_indexes
                 duplicate_ids.loc[group_indexes] = next_duplicate_id
                 next_duplicate_id += 1
                 nearby_set = set(nearby_indexes)
-                remaining_indexes = [
-                    index for index in remaining_indexes if index not in nearby_set
+                locations = [
+                    index for index in locations if index not in nearby_set
                 ]
 
     # Put the ID after borough_num, replacing it if it already exists.
