@@ -174,7 +174,7 @@ def main() -> None:
     )
 
     # Save the matching rows as a new CSV without changing all_pins.csv.
-    output_folder = Path(__file__).resolve().parent / "data" / "testing for duplicates"
+    output_folder = Path(__file__).resolve().parent / "data" / "tests" /"testing for duplicates"
     output_folder.mkdir(parents=True, exist_ok=True)
     output_path = output_folder / "matching_pins.csv"
     matching_pins.to_csv(output_path, index=False, encoding="utf-8-sig")

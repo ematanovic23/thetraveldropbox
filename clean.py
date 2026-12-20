@@ -18,7 +18,7 @@ pins = pd.read_csv(data_folder / "all_pins.csv", encoding="utf-8-sig")
 lines = pd.read_csv(data_folder / "all_lines.csv", encoding="utf-8-sig")
 
 
-def mark_period_locations_visited(data: pd.DataFrame) -> None:
+def mark_period_locations_visited(data: pd.DataFrame):
     """Mark names starting with a period as visited and remove that period."""
     visited = data.pop("visited") if "visited" in data.columns else False
     data.insert(data.columns.get_loc("description"), "visited", visited)
@@ -30,7 +30,7 @@ def mark_period_locations_visited(data: pd.DataFrame) -> None:
     ].str[1:]
 
 
-def add_duplicate_pin_ids(data: pd.DataFrame) -> None:
+def add_duplicate_pin_ids(data: pd.DataFrame):
     """Group same-name pins within the distance allowed for their source."""
     duplicate_ids = pd.Series(pd.NA, index=data.index, dtype="Int64")
     next_duplicate_id = 1
