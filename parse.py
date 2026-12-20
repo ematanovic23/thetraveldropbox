@@ -67,7 +67,7 @@ def parse_kml_file(kml_file):
             # gathering variables that are common to both pins and lines placemarks
             location_name = placemark.find('kml:name', kml_ns).text.strip()
             # getting rid of the filler placemarks used to represent regions that do not have any real location attached
-            if location_name == "color":
+            if location_name in {"color", "point"}:
                 continue
 
             description = re.sub(r'\s+', ' ', placemark.findtext('kml:description', default='', namespaces=kml_ns)).strip()
