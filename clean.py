@@ -16,7 +16,6 @@ data_folder = Path(__file__).resolve().parent / "data" / "combined"
 pins = pd.read_csv(data_folder / "all_pins.csv", encoding="utf-8-sig")
 lines = pd.read_csv(data_folder / "all_lines.csv", encoding="utf-8-sig")
 
-
 def mark_period_locations_visited(data: pd.DataFrame):
     """Mark names starting with a period as visited and remove that period."""
     visited = data.pop("visited") if "visited" in data.columns else False
@@ -65,10 +64,10 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
                 index
                 for index in locations
                 if distance_meters(
-                    locations.at[representative, "latitude"],
-                    locations.at[representative, "longitude"],
-                    locations.at[index, "latitude"],
-                    locations.at[index, "longitude"],
+                    data.at[representative, "latitude"],
+                    data.at[representative, "longitude"],
+                    data.at[index, "latitude"],
+                    data.at[index, "longitude"],
                 )
                 <= max_distance
             ]
@@ -91,11 +90,57 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
         duplicate_ids,
     )
 
+def extracting_description(data: pd.DataFrame):
+    """Run the extraction steps that clean descriptions."""
+    extract_events(data)
+
+
+def extract_events(data: pd.DataFrame):
+    """Move a leading event label and its text into the events column."""
+    if "events" not in data.columns:
+        data.insert(data.columns.get_loc("visited") + 1, "events", pd.NA)
+
+    description_column = data.columns.get_loc("description")
+    events_column = data.columns.get_loc("events")
+
+    for row_position, description in enumerate(data["description"].tolist()):
+        if not isinstance(description, str):
+            continue
+
+        lowered_description = description.casefold()
+        if lowered_description.startswith("events:"):
+            prefix_length = len("events:")
+        elif lowered_description.startswith("event:"):
+            prefix_length = len("event:")
+        else:
+            continue
+
+        # Convert HTML line-break tags into newlines so splitlines() can recognize them.
+        while True:
+            # Find the next <br> tag, ignoring capitalization.
+            html_break_position = description.casefold().find("<br>")
+            if html_break_position == -1:
+                break
+            # Replace the tag with a newline.
+            description = (
+                description[:html_break_position]
+                + "\n"
+                + description[html_break_position + len("<br>") :]
+            )
+
+        description_lines = description.splitlines(keepends=True)
+        event_text = description_lines[0][prefix_length:].strip()
+        remaining_description = "".join(description_lines[1:]).strip()
+        data.iat[row_position, events_column] = event_text
+        data.iat[row_position, description_column] = remaining_description
 
 # Apply this cleaning step to both datasets.
 mark_period_locations_visited(pins)
 mark_period_locations_visited(lines)
 add_duplicate_pin_ids(pins)
+add_duplicate_pin_ids(lines)
+extracting_description(pins)
+extracting_description(lines)
 
 # Save cleaned copies separately so the original CSV files stay unchanged.
 cleaned_folder = data_folder.parent / "cleaned"
