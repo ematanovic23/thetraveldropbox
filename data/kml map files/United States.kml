@@ -7226,11 +7226,11 @@
       </Placemark>
       <Placemark>
         <name>Ponquogue Beach</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLTYuW_FNAKsrh56QmNh9Aq4N6zu6oqzth8u2jaVcOWjDi6iuJNdhCJrlLNiPfE3pD0RLblTUYYjMsKGk12e8zZc2PknntKWgWYjInen06Ytpck2YTnRt9PEZ9mQ0PezMC-Idd57BsonB6R4VggOdOniMu7GZuEEL016AD6Pkx5HpzYlupxJRqdKmJBk-J-URlzEnh8EtxzNgaYAd9Bs2LMDvuS78acGBlHPkLqYsNJM1CIHXyUEX5SlI?authuser=0&fife=s16383" height="200" width="auto" /><br><br>At night it gets foggy. It ends up looking very cool]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgrUYLM2RbPsCP1B1iF9dvte9_gyTKNBzkSkXrKCQGHnmddgq4rX892ijLc4FAX_nqbtyv9RzIPC-yhuU9oFCLkdsap4q1jaIowXgRa1wZvUHdGywNFdxWjfWJbaqsoh92HnlE8brNvQPeCgsW59qz_5s_UHS5WiaOqCyKpIat64BIHKH1G05h1bYLFOLzQGVVzY3YnLFgQw2Nfi_p-Cam5JOWVmV7s5DagU-YKTa3P_-0jLfBo0dt1Njw?authuser=0&fife=s16383" height="200" width="auto" /><br><br>At night it gets foggy. It ends up looking very cool]]></description>
         <styleUrl>#icon-1701-E65100</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLTYuW_FNAKsrh56QmNh9Aq4N6zu6oqzth8u2jaVcOWjDi6iuJNdhCJrlLNiPfE3pD0RLblTUYYjMsKGk12e8zZc2PknntKWgWYjInen06Ytpck2YTnRt9PEZ9mQ0PezMC-Idd57BsonB6R4VggOdOniMu7GZuEEL016AD6Pkx5HpzYlupxJRqdKmJBk-J-URlzEnh8EtxzNgaYAd9Bs2LMDvuS78acGBlHPkLqYsNJM1CIHXyUEX5SlI?authuser=0&fife=s16383]]></value>
+            <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgrUYLM2RbPsCP1B1iF9dvte9_gyTKNBzkSkXrKCQGHnmddgq4rX892ijLc4FAX_nqbtyv9RzIPC-yhuU9oFCLkdsap4q1jaIowXgRa1wZvUHdGywNFdxWjfWJbaqsoh92HnlE8brNvQPeCgsW59qz_5s_UHS5WiaOqCyKpIat64BIHKH1G05h1bYLFOLzQGVVzY3YnLFgQw2Nfi_p-Cam5JOWVmV7s5DagU-YKTa3P_-0jLfBo0dt1Njw?authuser=0&fife=s16383]]></value>
           </Data>
         </ExtendedData>
         <Point>
@@ -7347,7 +7347,7 @@
       </Placemark>
       <Placemark>
         <name>Letchworth State Park</name>
-        <description><![CDATA[lower gorge area is where locals go and there is swimming holes there<br>ATTRACTION: Upper gorge trail<br>Biking, Equestrian Trails, Fishing, Hiking, Playground, Playing Fields<br>WINTER: Snowshoeing, X-Country Skiing, Swimming Pool]]></description>
+        <description><![CDATA[ATTRACTION: Upper gorge trail<br>Biking, Equestrian Trails, Fishing, Hiking, Playground, Playing Fields<br>lower gorge area is where locals go and there is swimming holes there<br>WINTER: Snowshoeing, X-Country Skiing, Swimming Pool]]></description>
         <styleUrl>#icon-1634-E65100</styleUrl>
         <Point>
           <coordinates>
@@ -7412,16 +7412,6 @@
         <Point>
           <coordinates>
             -75.8425178,42.9777694,0
-          </coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Taconic State Park</name>
-        <description><![CDATA[Famous attraction: sunset rock<br>hiking, biking, swimming, fishing, hunting,  museum<br>WINTER: snowmobiling, snowshoeing,  cross country skiing]]></description>
-        <styleUrl>#icon-1634-E65100</styleUrl>
-        <Point>
-          <coordinates>
-            -73.5195372,42.1210244,0
           </coordinates>
         </Point>
       </Placemark>
@@ -7677,7 +7667,7 @@
       </Placemark>
       <Placemark>
         <name>Green Lakes State Park</name>
-        <description><![CDATA[ATTRACTION: extremely blue/green lakes      hiking, swimming, biking, boat rentals, disc golf, fishing, hunting                                                  WINTER: snowshoeing, cross country skiing<br>ATTRACTION: Green Lake]]></description>
+        <description><![CDATA[ATTRACTION: extremely blue/green lakes<br>hiking, swimming, biking, boat rentals, disc golf, fishing, hunting                                                  WINTER: snowshoeing, cross country skiing<br>ATTRACTION: Green Lake]]></description>
         <styleUrl>#icon-1634-E65100</styleUrl>
         <Point>
           <coordinates>
@@ -7747,11 +7737,11 @@
       </Placemark>
       <Placemark>
         <name>.Niawanda Park</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhY2w-JPu_g0iQM2fwM1F0FY1YKwWzWD_45-mTyLuhsLfafC-3lTxTS-_X57TG7SisOWyu-FfdQw87KOXQH3PZw4Y0vkrVFf613F-658w4smm6LgdW5zPmCumu-_u5De9VZaa4JtCVAFmDhlX_6BWN19c5-q2G192z53QJ6nAbAy9SK7a70wXLMrfdXi0YqLtn2kAPld-y_-_aWwzUTvMoscCCpQnIL67VoBrFA-g-dpX40TAjzsReyx2A?authuser=0&fife=s16383" height="200" width="auto" /><br><br>11/6/25<br>This park is beautiful for a scenic overlook especially in the fall. I went here when I was having a sad day and just looked over the water, grass, and the people walking in my car.<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgapVz-Rc7TRBIAOwmRxBPGkPpV8IP7hg16rGXvaeeuVCJfSR8w3AYsxuyaXcDmHH7CuIh8rR0K48mwennu50SS6JE96z6adGAkhv1XMpNcgmeLVpuZ59P0AauYJsfUgpAD9sA96bS-6emKy4UMQznhCGE6VPjoDV3aFguZCHtSte4kUZ_IIOkONqa25YaUlqrdcVm-vpZ3sGMWUlD6kEvf-LxahEL0U0FyjL3_cjANnVq5CSvttL-r5PM?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgDi_7fL5K7ODC482NoosotqChm2S-qD5vc-B8Q2CyABjVo_SnjGLT6hQX_CdbEeeNbSH68To2BlslBDuN9o8q2s_zgS4TZsofVhSv9Yj349PrCGW-RikcLQFdI11865tG_TjEZWU5MPx7jcAYEFQrKd7lBnYIov_kTGcRKL2IhYOJ-HsT8b2ppFBJTfRV4Dcz1rvfaQCtFMnkNr3I5gdsZjjffWu6uuI8nMtZKXa5RqsQlthdIlUwIjo0?authuser=0&fife=s16383" height="200" width="auto" /><br><br>11/6/25<br>This park is beautiful for a scenic overlook especially in the fall. I went here when I was having a sad day and just looked over the water, grass, and the people walking in my car.<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgd79xLfWFgmpeZCP8jbYiDBUSYTZ-FniBYRUKi65Kw4POLUBH35oDA0T9r2kUFKm6s5CPxnWlHwuDDuU3mpOjlVphaJ3Cr4O2EAQjSCx-jJGVElokgEURrWt4A9XvKUOmviJ1F3wuCCm7fGyjp-WmYkceohMST9ANRZ1kPQleqU_o4SboilC0rBimGnstyel6K-QZ8ebQ0Sq4aQ20y4IZ8vJ4xcEWR_eCStDgsSlhJtUuLZ5WEep9lGF4?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
         <styleUrl>#icon-1720-E65100</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhY2w-JPu_g0iQM2fwM1F0FY1YKwWzWD_45-mTyLuhsLfafC-3lTxTS-_X57TG7SisOWyu-FfdQw87KOXQH3PZw4Y0vkrVFf613F-658w4smm6LgdW5zPmCumu-_u5De9VZaa4JtCVAFmDhlX_6BWN19c5-q2G192z53QJ6nAbAy9SK7a70wXLMrfdXi0YqLtn2kAPld-y_-_aWwzUTvMoscCCpQnIL67VoBrFA-g-dpX40TAjzsReyx2A?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgapVz-Rc7TRBIAOwmRxBPGkPpV8IP7hg16rGXvaeeuVCJfSR8w3AYsxuyaXcDmHH7CuIh8rR0K48mwennu50SS6JE96z6adGAkhv1XMpNcgmeLVpuZ59P0AauYJsfUgpAD9sA96bS-6emKy4UMQznhCGE6VPjoDV3aFguZCHtSte4kUZ_IIOkONqa25YaUlqrdcVm-vpZ3sGMWUlD6kEvf-LxahEL0U0FyjL3_cjANnVq5CSvttL-r5PM?authuser=0&fife=s16383]]></value>
+            <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgDi_7fL5K7ODC482NoosotqChm2S-qD5vc-B8Q2CyABjVo_SnjGLT6hQX_CdbEeeNbSH68To2BlslBDuN9o8q2s_zgS4TZsofVhSv9Yj349PrCGW-RikcLQFdI11865tG_TjEZWU5MPx7jcAYEFQrKd7lBnYIov_kTGcRKL2IhYOJ-HsT8b2ppFBJTfRV4Dcz1rvfaQCtFMnkNr3I5gdsZjjffWu6uuI8nMtZKXa5RqsQlthdIlUwIjo0?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgd79xLfWFgmpeZCP8jbYiDBUSYTZ-FniBYRUKi65Kw4POLUBH35oDA0T9r2kUFKm6s5CPxnWlHwuDDuU3mpOjlVphaJ3Cr4O2EAQjSCx-jJGVElokgEURrWt4A9XvKUOmviJ1F3wuCCm7fGyjp-WmYkceohMST9ANRZ1kPQleqU_o4SboilC0rBimGnstyel6K-QZ8ebQ0Sq4aQ20y4IZ8vJ4xcEWR_eCStDgsSlhJtUuLZ5WEep9lGF4?authuser=0&fife=s16383]]></value>
           </Data>
         </ExtendedData>
         <Point>
@@ -8462,7 +8452,7 @@
       </Placemark>
       <Placemark>
         <name>.Delaware Water Gap</name>
-        <description><![CDATA[attraction: Mount Tammy trail                          hiking, biking, boats (motorized and non-motorized), fishing, hunting<br><br>June 19, 2026 - Mount Tammy via Red dot trail. Be sure to get here early because it is a small parking lot for how popular it is and it is right off the side of the highway so even if you wanted to park on the side of the road you couldn't. Although you are no allowed to swim and there are numerous signs saying so people do it all the time and so did I. It was the highlight of this trip. The swimming hole is in a great location nearing the end of the trail. You get hot from hiking and its right there waiting for you. It is not too far from the parking lot either. The views here are very pretty.]]></description>
+        <description><![CDATA[attraction: Mount Tammy trail<br>hiking, biking, boats (motorized and non-motorized), fishing, hunting<br><br>June 19, 2026 - Mount Tammy via Red dot trail. Be sure to get here early because it is a small parking lot for how popular it is and it is right off the side of the highway so even if you wanted to park on the side of the road you couldn't. Although you are no allowed to swim and there are numerous signs saying so people do it all the time and so did I. It was the highlight of this trip. The swimming hole is in a great location nearing the end of the trail. You get hot from hiking and its right there waiting for you. It is not too far from the parking lot either. The views here are very pretty.]]></description>
         <styleUrl>#icon-1634-AFB42B</styleUrl>
         <Point>
           <coordinates>
@@ -8492,11 +8482,11 @@
       </Placemark>
       <Placemark>
         <name>.Epply Island</name>
-        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjMHlUGroKIWsBgDUALwjUjM2-0Ot_wujOosMJVL1xpbCExM39NoGBmNiXKz378wzteACM0X3k0WdmW-7OKq8B_XpC519LM_OnzufwnrkPwnDx6hjcQVkKq9MvNTbe_mhX0TjPrjGzr6dj1WVbxd1kHmgom3Lspodh87uqEVLR9FsKTL6gcrVo8u0Je6V9_Gp-ZW8DLEHQn2g8xE3dQgso_ngprymJPO_wjHBv-M5cnBIbWN9fAjRVs6CA?authuser=0&fife=s16383" height="200" width="auto" /><br><br>This whole lake is fun especially if you bring any watersport activities to do but something about epply island stood out to me. There are places on the lake where you can rent out a boat.<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiyJnna4Imp2aC07n6QtMeCjkVvhi-fP-9mIaB7wNJhgvlk2nxwZ4JFsgoLddtwhnn3sOM7T4nZA0cK_0d-RyCZRKb9Ywa2YIQ5Jc3utETWoK9ow2z5MmZCaOFhCq1626aVCJs4hcp1C_b4W1hdHkwM2Q7i9HcXbmupMkjZvN_665ihCyuB6MUvDG7xeE1zTEyi-OABvbq8sLk0OspfTqedaquHXp1PPb4BfEKeW0hbVpda9PFp9O5iA0w?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgCwEsTkkV8IrJp0CB4zwGR0BAhkDISjHI4WUHGQh32gMwOQrzuKdKk5pmFGlgBB6a6vyhUHltfxG1KQShhmovGALWwBZZqpHfJ_km_7RYqtE3MJjiJ5lKKYsd-PXCC37CaqxSjTkFJxn4qYNid1Nf7J5dexjbqKXtGFsyb_rJT3QSaiUPBRJmktQQjIRNPCNDUEbL-TK9AZIHCkRCegGYFwhG7FgnM9JnKa5l6QxssV4squ7bx7FLZbFE?authuser=0&fife=s16383" height="200" width="auto" /><br><br>This whole lake is fun especially if you bring any watersport activities to do but something about epply island stood out to me. There are places on the lake where you can rent out a boat.<br><br><img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjDubAaVq7X9GzEfWMFYiXTyrGlNbqZ9dtGWR74iNVMQmEucnaNd33BXRKGJLR9beBH_6woaQJ7wOAK6et-a3anBmQdnRaYk7yFXELP1bXw43ArNHZ8IFplbI5JTr4j_dS2SN0sgY-eicZqyRHBKzcQJ_Px7tNj_-Vctev6j0z8PJIwhowdWgi6imp4VxP5hrpzxXjWVo20lHikbaTkH-ard92G4qzb_GTb465NLUBGDywYEOAwyUGlCMk?authuser=0&fife=s16383" height="200" width="auto" />]]></description>
         <styleUrl>#icon-1720-AFB42B</styleUrl>
         <ExtendedData>
           <Data name="gx_media_links">
-            <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjMHlUGroKIWsBgDUALwjUjM2-0Ot_wujOosMJVL1xpbCExM39NoGBmNiXKz378wzteACM0X3k0WdmW-7OKq8B_XpC519LM_OnzufwnrkPwnDx6hjcQVkKq9MvNTbe_mhX0TjPrjGzr6dj1WVbxd1kHmgom3Lspodh87uqEVLR9FsKTL6gcrVo8u0Je6V9_Gp-ZW8DLEHQn2g8xE3dQgso_ngprymJPO_wjHBv-M5cnBIbWN9fAjRVs6CA?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiyJnna4Imp2aC07n6QtMeCjkVvhi-fP-9mIaB7wNJhgvlk2nxwZ4JFsgoLddtwhnn3sOM7T4nZA0cK_0d-RyCZRKb9Ywa2YIQ5Jc3utETWoK9ow2z5MmZCaOFhCq1626aVCJs4hcp1C_b4W1hdHkwM2Q7i9HcXbmupMkjZvN_665ihCyuB6MUvDG7xeE1zTEyi-OABvbq8sLk0OspfTqedaquHXp1PPb4BfEKeW0hbVpda9PFp9O5iA0w?authuser=0&fife=s16383]]></value>
+            <value><![CDATA[https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgCwEsTkkV8IrJp0CB4zwGR0BAhkDISjHI4WUHGQh32gMwOQrzuKdKk5pmFGlgBB6a6vyhUHltfxG1KQShhmovGALWwBZZqpHfJ_km_7RYqtE3MJjiJ5lKKYsd-PXCC37CaqxSjTkFJxn4qYNid1Nf7J5dexjbqKXtGFsyb_rJT3QSaiUPBRJmktQQjIRNPCNDUEbL-TK9AZIHCkRCegGYFwhG7FgnM9JnKa5l6QxssV4squ7bx7FLZbFE?authuser=0&fife=s16383 https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjDubAaVq7X9GzEfWMFYiXTyrGlNbqZ9dtGWR74iNVMQmEucnaNd33BXRKGJLR9beBH_6woaQJ7wOAK6et-a3anBmQdnRaYk7yFXELP1bXw43ArNHZ8IFplbI5JTr4j_dS2SN0sgY-eicZqyRHBKzcQJ_Px7tNj_-Vctev6j0z8PJIwhowdWgi6imp4VxP5hrpzxXjWVo20lHikbaTkH-ard92G4qzb_GTb465NLUBGDywYEOAwyUGlCMk?authuser=0&fife=s16383]]></value>
           </Data>
         </ExtendedData>
         <Point>
@@ -9434,7 +9424,7 @@
       </Placemark>
       <Placemark>
         <name>White Mountain National Forest</name>
-        <description><![CDATA[Biking, canoeing, climbing/caving, hiking, fishing, hunting, picnicking, scenic drives, swimming<br>WINTER: sledding/tubing, snowmobiling, cross country skiing, snowshoeing<br>ATTRACTION: Franconia Notch Region]]></description>
+        <description><![CDATA[ATTRACTION: Franconia Notch Region<br>Biking, canoeing, climbing/caving, hiking, fishing, hunting, picnicking, scenic drives, swimming<br>WINTER: sledding/tubing, snowmobiling, cross country skiing, snowshoeing]]></description>
         <styleUrl>#icon-1634-BDBDBD</styleUrl>
         <Point>
           <coordinates>
@@ -9631,6 +9621,16 @@
         <Point>
           <coordinates>
             -71.5575809,41.1722359,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Taconic State Park</name>
+        <description><![CDATA[ATTRACTION: sunset rock<br>hiking, biking, swimming, fishing, hunting,  museum<br>WINTER: snowmobiling, snowshoeing,  cross country skiing]]></description>
+        <styleUrl>#icon-1634-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            -73.5195372,42.1210244,0
           </coordinates>
         </Point>
       </Placemark>
@@ -9853,7 +9853,7 @@
       </Placemark>
       <Placemark>
         <name>Kaunaʻoa (Mauna Kea) Beach</name>
-        <description>attraction: stargazing                                  swimming, snorkeling, kayaking</description>
+        <description>stargazing, swimming, snorkeling, kayaking</description>
         <styleUrl>#icon-1634-F9A825</styleUrl>
         <Point>
           <coordinates>
@@ -11593,7 +11593,7 @@
       </Placemark>
       <Placemark>
         <name>Glacier National Park</name>
-        <description>attractions: cracker lake, iceberg lake, pebble shore lake, going to the sun road (biking)        biking, boating, fishing, guided tours, hiking, ranger led programs                                                    WINTER: cross country skiing</description>
+        <description><![CDATA[attractions: cracker lake, iceberg lake, pebble shore lake, bike sun road (biking)<br>biking, boating, fishing, guided tours, hiking, ranger led programs<br>WINTER: cross country skiing]]></description>
         <styleUrl>#icon-1634-880E4F</styleUrl>
         <Point>
           <coordinates>
@@ -11712,7 +11712,7 @@
       </Placemark>
       <Placemark>
         <name>.Key Biscayne</name>
-        <description><![CDATA[3.5/5 If you have the time go<br>July 29, 2025 - This island deserves the whole day. Out of all the beaches I went to, in Miami, Fort Lauderdale and here, Cape Florida beach was the only one with clear water. It wasn't overcrowded with people and the light house is apart of the beach. For a snack we ended up at an amazing acai bowl place called the spruce juice which is labeled on this map. Simple cafe but the bowls were great. Maybe we were just hungry but it was really good regardless. In my experience there I would stay in the south part of Key Biscayne for beaches and nature. I only say the east side of the north, specifically around Crandon Beach and it wasn't all too exciting. The south part of the island is peaceful and its nice to just walk around. You'll see a bunch of iguanas. This island is known for its flowers but I didn't see many. To end it off we ate at Rusty Pelican in Virginia Key which is labeled on the map so you can see my review there.<br><br>ATTRACTIONS: swimming, walking]]></description>
+        <description><![CDATA[3.5/5 If you have the time go<br>July 29, 2025 - This island deserves the whole day. Out of all the beaches I went to, in Miami, Fort Lauderdale and here, Cape Florida beach was the only one with clear water. It wasn't overcrowded with people and the light house is apart of the beach. For a snack we ended up at an amazing acai bowl place called the spruce juice which is labeled on this map. Simple cafe but the bowls were great. Maybe we were just hungry but it was really good regardless. In my experience there I would stay in the south part of Key Biscayne for beaches and nature. I only say the east side of the north, specifically around Crandon Beach and it wasn't all too exciting. The south part of the island is peaceful and its nice to just walk around. You'll see a bunch of iguanas. This island is known for its flowers but I didn't see many. To end it off we ate at Rusty Pelican in Virginia Key which is labeled on the map so you can see my review there.<br><br> swimming, walking]]></description>
         <styleUrl>#icon-1634-E65100</styleUrl>
         <Point>
           <coordinates>
@@ -11839,7 +11839,7 @@
       </Placemark>
       <Placemark>
         <name>Peanut Island</name>
-        <description><![CDATA[ATTRACTIONS: Boardwalk, boat tours, chiki huts, fishing, jet skis, kayaking, paddle boarding, snorkeling, walking paths<br>Visitors can find natural areas with fewer people on the island’s south and west sides.]]></description>
+        <description><![CDATA[Boardwalk, boat tours, chiki huts, fishing, jet skis, kayaking, paddle boarding, snorkeling, walking paths<br>Visitors can find natural areas with fewer people on the island’s south and west sides.]]></description>
         <styleUrl>#icon-1634-E65100</styleUrl>
         <Point>
           <coordinates>
@@ -11868,7 +11868,7 @@
       </Placemark>
       <Placemark>
         <name>Get Up and Go Kayaking - South Beach</name>
-        <description>ATTRACTIONS: glow in the dark kayaking</description>
+        <description>glow in the dark kayaking</description>
         <styleUrl>#icon-1720-E65100</styleUrl>
         <Point>
           <coordinates>
@@ -12570,7 +12570,7 @@
       </Placemark>
       <Placemark>
         <name>False Cape State Park</name>
-        <description>attraction: sleep on the beach               campsites, and cabins</description>
+        <description><![CDATA[attraction: sleep on the beach<br>campsites, and cabins]]></description>
         <styleUrl>#icon-1765-880E4F</styleUrl>
         <Point>
           <coordinates>
@@ -12861,7 +12861,7 @@
       </Placemark>
       <Placemark>
         <name>Presque Isle Park</name>
-        <description><![CDATA[It’s known for crystal-clear water, dramatic cliffs, and miles of scenic walking and hiking trails.<br>ATTRACTION: Black Rocks (cliff diving)<br>hiking, boating, biking, fishing, kayaking/paddleboarding, swimming<br>WINTER: ice fishing, cross country skiing]]></description>
+        <description><![CDATA[ATTRACTION: Black Rocks (cliff diving)<br>It’s known for crystal-clear water, dramatic cliffs, and miles of scenic walking and hiking trails.<br>hiking, boating, biking, fishing, kayaking/paddleboarding, swimming<br>WINTER: ice fishing, cross country skiing]]></description>
         <styleUrl>#icon-1634-F9A825</styleUrl>
         <Point>
           <coordinates>
@@ -12881,7 +12881,7 @@
       </Placemark>
       <Placemark>
         <name>.Pictured Rocks National Lakeshore</name>
-        <description><![CDATA[ATTRACTION: The Chapel Loop Trail, sables falls, sable beach, log slide overlook, Au Stable Light Station Overlook, Grand Sable Dunes Overlook, Hurricane River Campground<br>hiking, kayak, boating, fishing, swimming<br>WINTER: ice climbing, snowshoeing, cross-country skiing, snowmobiling<br><br>July 15, 2026 - I spent my whole day hiking this area. 14 miles in total which was the record for the most I hiked in a day which I beat 4 days later in the Adirondacks at 16 miles though not really important to this journal. I did the Chapel Loop Trail and took slightly different path at the end to reach Mosquito Falls that is 10 miles with little elevation gain. The views are very beautiful although I did get stuck with the smoke for all of it from the Canada fires. I do not recommend hiking in the smoke but I did it and I came out alive. To what you wish and figure out what you are willing to risk. Although I didn't have clear views the smoke gave it an eerie, whimsical fear.]]></description>
+        <description><![CDATA[ATTRACTION: The Chapel Loop Trail, sables falls, sable beach, log slide overlook, Au Stable Light Station Overlook, Grand Sable Dunes Overlook<br>hiking, kayak, boating, fishing, swimming<br>WINTER: ice climbing, snowshoeing, cross-country skiing, snowmobiling<br><br>July 15, 2026 - I spent my whole day hiking this area. 14 miles in total which was the record for the most I hiked in a day which I beat 4 days later in the Adirondacks at 16 miles though not really important to this journal. I did the Chapel Loop Trail and took slightly different path at the end to reach Mosquito Falls that is 10 miles with little elevation gain. The views are very beautiful although I did get stuck with the smoke for all of it from the Canada fires. I do not recommend hiking in the smoke but I did it and I came out alive. To what you wish and figure out what you are willing to risk. Although I didn't have clear views the smoke gave it an eerie, whimsical fear.]]></description>
         <styleUrl>#icon-1634-F9A825</styleUrl>
         <Point>
           <coordinates>
@@ -13010,7 +13010,7 @@
       </Placemark>
       <Placemark>
         <name>.Pictured Rocks National Lakeshore</name>
-        <description><![CDATA[camping, backcountry camping<br>they have winter camping as well<br><br>July 14 to 16, 2026 - I went camping here at two locations. The first one was Little Beaver Campground. I went to site 9 which was secluded compared to the other sites. A small walk into the forest that I had to hike at night to but fun after you get past all your nerves. The campsite itself was nice and the bathrooms were pit toilets which seems to be the case for every national park service campground in Michigan.<br>The second campground was Cliffs Campground specifically the individual site not the group which can fit up to 6 people. You have have walk about 2.5 miles on a trail to get here. At this time of year it was slightly boggy. If you have a choice to book any of the sites 1 to 3 I would recommend to not choose 3 since all the trees surrounding it are leaning into the site. They won't fall but it does give it an eerie feel. There is an open pit toilet a little away from the sites]]></description>
+        <description><![CDATA[attraction: Hurricane River Campground<br>camping, backcountry camping<br>they have winter camping as well<br><br>July 14 to 16, 2026 - I went camping here at two locations. The first one was Little Beaver Campground. I went to site 9 which was secluded compared to the other sites. A small walk into the forest that I had to hike at night to but fun after you get past all your nerves. The campsite itself was nice and the bathrooms were pit toilets which seems to be the case for every national park service campground in Michigan.<br>The second campground was Cliffs Campground specifically the individual site not the group which can fit up to 6 people. You have have walk about 2.5 miles on a trail to get here. At this time of year it was slightly boggy. If you have a choice to book any of the sites 1 to 3 I would recommend to not choose 3 since all the trees surrounding it are leaning into the site. They won't fall but it does give it an eerie feel. There is an open pit toilet a little away from the sites]]></description>
         <styleUrl>#icon-1765-F9A825</styleUrl>
         <Point>
           <coordinates>
@@ -13427,7 +13427,7 @@
       </Placemark>
       <Placemark>
         <name>Wallowa Mountains</name>
-        <description>ATTRACTIONS: wallowa river loop trail, timberline trail                                                                       fishing, hiking, hunting, OHV riding                    WINTER: cross country skiing, snowmobiling, snowshoeing, </description>
+        <description><![CDATA[ATTRACTIONS: wallowa river loop trail, timberline trail<br>fishing, hiking, hunting, OHV riding<br>WINTER: cross country skiing, snowmobiling, snowshoeing, ]]></description>
         <styleUrl>#icon-1634-01579B</styleUrl>
         <Point>
           <coordinates>

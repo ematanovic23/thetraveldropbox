@@ -7,6 +7,8 @@ import pandas as pd
 NYC_SOURCE_NAME = "new york city"
 NYC_DUPLICATE_DISTANCE_METERS = 1_000
 OTHER_DUPLICATE_DISTANCE_METERS = 25_000
+# Used when no <br> is present; these activity labels stay in the description.
+ACTIVITY_KEYWORDS = ("hiking", "biking", "winter:")
 
 # Tell Python where to find the CSV files so the next lines can open them.
 data_folder = Path(__file__).resolve().parent / "data" / "combined"
@@ -44,6 +46,7 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
             * cos(latitude2)
             * sin(longitude_difference / 2) ** 2
         )
+        # Convert the great-circle distance to meters.
         return 2 * 6_371_000 * asin(sqrt(min(1, haversine)))
 
     # First group pins by location and source names, then compare coordinates.
@@ -93,45 +96,106 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
 def extracting_description(data: pd.DataFrame):
     """Run the extraction steps that clean descriptions."""
     extract_events(data)
+    extract_attraction(data)
 
 
 def extract_events(data: pd.DataFrame):
     """Move a leading event label and its text into the events column."""
-    if "events" not in data.columns:
-        data.insert(data.columns.get_loc("visited") + 1, "events", pd.NA)
+    _extract_events_and_attractions_field(
+        data, "event:", "events:", "events", "visited", ACTIVITY_KEYWORDS
+    )
+
+
+def extract_attraction(data: pd.DataFrame):
+    """Move a leading attraction label and its text into the attractions column."""
+    _extract_events_and_attractions_field(
+        data,
+        "attraction:",
+        "attractions:",
+        "attractions",
+        "visited",
+        ACTIVITY_KEYWORDS,
+    )
+
+
+def _extract_events_and_attractions_field(
+    data: pd.DataFrame,
+    singular_prefix: str,
+    plural_prefix: str,
+    output_column: str,
+    insert_after_column: str,
+    activity_keywords: tuple,
+):
+    """Extract labeled text up to an HTML break or activity keyword."""
+    if output_column not in data.columns:
+        insert_position = data.columns.get_loc(insert_after_column) + 1
+        data.insert(insert_position, output_column, pd.NA)
 
     description_column = data.columns.get_loc("description")
-    events_column = data.columns.get_loc("events")
+    output_column_position = data.columns.get_loc(output_column)
 
     for row_position, description in enumerate(data["description"].tolist()):
         if not isinstance(description, str):
             continue
 
-        lowered_description = description.casefold()
-        if lowered_description.startswith("events:"):
-            prefix_length = len("events:")
-        elif lowered_description.startswith("event:"):
-            prefix_length = len("event:")
+        casefold_description = description.casefold()
+        if casefold_description.startswith(plural_prefix):
+            prefix_length = len(plural_prefix)
+        elif casefold_description.startswith(singular_prefix):
+            prefix_length = len(singular_prefix)
         else:
             continue
 
-        # Convert HTML line-break tags into newlines so splitlines() can recognize them.
-        while True:
-            # Find the next <br> tag, ignoring capitalization.
-            html_break_position = description.casefold().find("<br>")
-            if html_break_position == -1:
-                break
-            # Replace the tag with a newline.
-            description = (
-                description[:html_break_position]
-                + "\n"
-                + description[html_break_position + len("<br>") :]
-            )
+        # Use the matched prefix length to exclude the label from the extracted value.
+        # Find <br> directly; remove the tag when splitting the description.
+        html_break_position = casefold_description.find("<br>", prefix_length)
+        if html_break_position != -1:
+            split_position = html_break_position
+            delimiter_length = len("<br>")
+        else:
+            # If there is no <br>, stop before the first standalone activity keyword.
+            split_position = -1
+            for position in range(prefix_length, len(description)):
+                preceding_character = description[position - 1] if position else ""
+                # Ignore keyword matches that are part of a larger word.
+                if preceding_character.isalnum() or preceding_character == "_":
+                    continue
 
-        description_lines = description.splitlines(keepends=True)
-        event_text = description_lines[0][prefix_length:].strip()
-        remaining_description = "".join(description_lines[1:]).strip()
-        data.iat[row_position, events_column] = event_text
+                
+                for keyword in activity_keywords:
+                    # Check whether this text matches the activity keyword, ignoring capitalization.
+                    if (
+                        description[position : position + len(keyword)].casefold()
+                        != keyword
+                    ):
+                        continue
+
+                    following_position = position + len(keyword)
+                    # Check the word's ending too; winter: already includes its delimiter.
+                    if keyword.endswith(":") or following_position == len(description):
+                        split_position = position
+                        break
+                    following_character = description[following_position]
+                    if not (
+                        following_character.isalnum()
+                        or following_character == "_"
+                    ):
+                        split_position = position
+                        break
+
+                if split_position != -1:
+                    break
+
+            if split_position == -1:
+                split_position = len(description)
+            delimiter_length = 0
+
+        # Remove <br> from the description, but keep an activity keyword there.
+        extracted_text = description[prefix_length:split_position].strip()
+        remaining_description = description[
+            split_position + delimiter_length :
+        ].strip()
+        data.iat[row_position, output_column_position] = extracted_text
         data.iat[row_position, description_column] = remaining_description
 
 # Apply this cleaning step to both datasets.
