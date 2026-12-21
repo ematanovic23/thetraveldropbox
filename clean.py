@@ -95,8 +95,32 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
 
 def extracting_description(data: pd.DataFrame):
     """Run the extraction steps that clean descriptions."""
+    remove_description_images(data)
     extract_events(data)
     extract_attraction(data)
+
+
+def remove_description_images(data: pd.DataFrame):
+    """Remove HTML image tags from descriptions."""
+    description_column = data.columns.get_loc("description")
+
+    # Process each description; skip missing values.
+    for row_position, description in enumerate(data["description"].tolist()):
+        if not isinstance(description, str):
+            continue
+
+        while True:
+            # Find the next image tag; stop when there are no more.
+            image_start = description.find("<img")
+            if image_start == -1:
+                break
+
+            # Find the closing > and remove the complete image tag.
+            image_end = description.find(">", image_start)
+            description = description[:image_start] + description[image_end + 1 :]
+
+        # Remove spaces left at the start so the extraction labels are detectable.
+        data.iat[row_position, description_column] = description.lstrip()
 
 
 def extract_events(data: pd.DataFrame):
