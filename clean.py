@@ -93,8 +93,8 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
         duplicate_ids,
     )
 
-def extracting_description(data: pd.DataFrame):
-    """Run the extraction steps that clean descriptions."""
+def extracting_description(data: pd.DataFrame, include_blog: bool = False):
+    """Clean descriptions and optionally extract blogs for pins."""
     remove_description_images(data)
     # Image removal can leave extra whitespace or adjacent <br> tags behind.
     # Normalize those before extracting websites, events, or attractions.
@@ -102,6 +102,8 @@ def extracting_description(data: pd.DataFrame):
     extract_website(data)
     extract_events(data)
     extract_attraction(data)
+    if include_blog:
+        extract_blog(data)
 
 
 def remove_description_images(data: pd.DataFrame):
@@ -220,6 +222,30 @@ def extract_attraction(data: pd.DataFrame):
     )
 
 
+def extract_blog(data: pd.DataFrame):
+    """Move descriptions without <br> into blog for visited rows."""
+    if "blog" not in data.columns:
+        data.insert(data.columns.get_loc("website") + 1, "blog", pd.NA)
+
+    description_column = data.columns.get_loc("description")
+    blog_column = data.columns.get_loc("blog")
+    visited_rows = data["visited"].eq(True).fillna(False).tolist()
+
+    # Only visited rows with no <br> are treated as blogs.
+    for row_position, is_visited in enumerate(visited_rows):
+        if not is_visited:
+            continue
+
+        description = data.iat[row_position, description_column]
+        blog = description.strip()
+        if "<br>" in blog:
+            continue
+
+        # Move the full description into blog and leave description empty.
+        data.iat[row_position, blog_column] = blog
+        data.iat[row_position, description_column] = ""
+
+
 def _extract_events_and_attractions_field(
     data: pd.DataFrame,
     singular_prefix: str,
@@ -305,7 +331,7 @@ mark_period_locations_visited(pins)
 mark_period_locations_visited(lines)
 add_duplicate_pin_ids(pins)
 add_duplicate_pin_ids(lines)
-extracting_description(pins)
+extracting_description(pins, include_blog=True)
 extracting_description(lines)
 
 # Save cleaned copies separately so the original CSV files stay unchanged.
