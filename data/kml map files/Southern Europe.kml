@@ -2196,7 +2196,7 @@
       </Placemark>
       <Placemark>
         <name>Dow Jones Bar</name>
-        <description>https://dowjonesbar.com/  (https://dowjonesbar.com/ )                                         A bar that works like a stock market</description>
+        <description><![CDATA[https://dowjonesbar.com/<br>A bar that works like a stock market]]></description>
         <styleUrl>#icon-1517-558B2F</styleUrl>
         <Point>
           <coordinates>

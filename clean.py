@@ -96,6 +96,10 @@ def add_duplicate_pin_ids(data: pd.DataFrame):
 def extracting_description(data: pd.DataFrame):
     """Run the extraction steps that clean descriptions."""
     remove_description_images(data)
+    # Image removal can leave extra whitespace or adjacent <br> tags behind.
+    # Normalize those before extracting websites, events, or attractions.
+    normalize_descriptions(data)
+    extract_website(data)
     extract_events(data)
     extract_attraction(data)
 
@@ -119,8 +123,82 @@ def remove_description_images(data: pd.DataFrame):
             image_end = description.find(">", image_start)
             description = description[:image_start] + description[image_end + 1 :]
 
-        # Remove spaces left at the start so the extraction labels are detectable.
-        data.iat[row_position, description_column] = description.lstrip()
+        # Trim extra whitespace and line breaks from both ends of the description.
+        data.iat[row_position, description_column] = description.strip()
+
+
+def normalize_descriptions(data: pd.DataFrame):
+    """Normalize whitespace and <br> tags before extraction."""
+    description_column = data.columns.get_loc("description")
+
+    # Normalize each text description and leave missing values unchanged.
+    for row_position, description in enumerate(data["description"].tolist()):
+        if not isinstance(description, str):
+            continue
+
+        data.iat[row_position, description_column] = _normalize_description_text(
+            description
+        )
+
+
+def _normalize_description_text(description: str):
+    """Clean spacing around text and <br> separators."""
+    # Normalize whitespace within each section without removing the <br> separators.
+    description = "<br>".join(
+        " ".join(section.split()) for section in description.split("<br>")
+    )
+
+    # Collapse repeated breaks and remove breaks left at either end.
+    while "<br><br>" in description:
+        description = description.replace("<br><br>", "<br>")
+    while description.startswith("<br>"):
+        description = description[len("<br>") :]
+    while description.endswith("<br>"):
+        description = description[: -len("<br>")]
+
+    return description.strip()
+
+
+def extract_website(data: pd.DataFrame):
+    """Move one https URL from description into the website column."""
+    # Create the output column only when it is missing.
+    if "website" not in data.columns:
+        data.insert(data.columns.get_loc("visited") + 1, "website", pd.NA)
+
+    description_column = data.columns.get_loc("description")
+    website_column = data.columns.get_loc("website")
+
+    # Process each text description; leave missing values unchanged.
+    for row_position, description in enumerate(data["description"].tolist()):
+        if not isinstance(description, str):
+            continue
+
+        # Find the URL even when it appears in the middle of the description.
+        website_start = description.find("https://")
+        if website_start == -1:
+            continue
+
+        # The URL ends at whitespace, an HTML tag, or a quote.
+        website_end = website_start + len("https://")
+        while (
+            website_end < len(description)
+            and not description[website_end].isspace()
+            and description[website_end] not in "<>\"'"
+        ):
+            website_end += 1
+
+        # Remove punctuation that belongs to the surrounding text.
+        website = description[website_start:website_end].rstrip(".,;")
+        description = (
+            description[:website_start]
+            + description[website_start + len(website) :]
+        )
+
+        # Store the URL separately and put the cleaned text back into description.
+        data.iat[row_position, website_column] = website
+        data.iat[row_position, description_column] = _normalize_description_text(
+            description
+        )
 
 
 def extract_events(data: pd.DataFrame):
@@ -150,7 +228,7 @@ def _extract_events_and_attractions_field(
     insert_after_column: str,
     activity_keywords: tuple,
 ):
-    """Extract labeled text up to an HTML break or activity keyword."""
+    """Extract to <br>, or to an activity keyword when no <br> exists."""
     if output_column not in data.columns:
         insert_position = data.columns.get_loc(insert_after_column) + 1
         data.insert(insert_position, output_column, pd.NA)
