@@ -1,3 +1,4 @@
+import re
 from math import asin, cos, radians, sin, sqrt
 from pathlib import Path
 
@@ -223,7 +224,7 @@ def extract_attraction(data: pd.DataFrame):
 
 
 def extract_blog(data: pd.DataFrame):
-    """Move descriptions without <br> into blog for visited rows."""
+    """Move visited blog text into the blog column."""
     if "blog" not in data.columns:
         data.insert(data.columns.get_loc("website") + 1, "blog", pd.NA)
 
@@ -231,19 +232,53 @@ def extract_blog(data: pd.DataFrame):
     blog_column = data.columns.get_loc("blog")
     visited_rows = data["visited"].eq(True).fillna(False).tolist()
 
-    # Only visited rows with no <br> are treated as blogs.
+    # A /5 rating, short date, or no <br> identifies the full description as a blog.
     for row_position, is_visited in enumerate(visited_rows):
         if not is_visited:
             continue
 
         description = data.iat[row_position, description_column]
-        blog = description.strip()
-        if "<br>" in blog:
-            continue
+        description_text = description.strip()
 
-        # Move the full description into blog and leave description empty.
+        # A short date such as 11/6/25 marks the entire description as a blog.
+        has_short_date = (
+            re.search(r"\b\d{1,2}/\d{1,2}/\d{2}\b", description_text) is not None
+        )
+
+        # None means the whole description should be moved into the blog column.
+        blog_start = None
+
+        # When a break exists without a rating or short date, use a full year
+        # to find where the blog section begins.
+        if (
+            "<br>" in description_text
+            and "/5" not in description_text
+            and not has_short_date
+        ):
+            # A full year is the marker for locating the start of the blog section.
+            year_match = re.search(r"\b20\d{2}\b", description_text)
+            if year_match is None:
+                continue
+
+            # Find the closest <br> before the year; earlier text stays a description.
+            break_position = description_text.rfind("<br>", 0, year_match.start())
+            if break_position == -1:
+                continue
+            blog_start = break_position
+
+        # Without a split point, the rating, short date, or missing <br>
+        # identifies the complete description as the blog.
+        if blog_start is None:
+            blog = description_text
+            remaining_description = ""
+        else:
+            # Remove the separator from the blog and retain text before it.
+            blog = description_text[blog_start + len("<br>") :].strip()
+            remaining_description = description_text[:blog_start].strip()
+
+        # Move the selected blog text and leave any earlier description in place.
         data.iat[row_position, blog_column] = blog
-        data.iat[row_position, description_column] = ""
+        data.iat[row_position, description_column] = remaining_description
 
 
 def _extract_events_and_attractions_field(
