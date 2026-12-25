@@ -12,8 +12,8 @@ Odd one-off rows get fixed in the source (My Maps / KML), not with special rules
 | 2 | Blank form per row, write fields to columns | Done (form is empty until steps 3–9 fill it) |
 | 3 | Remove images, extract websites | Done |
 | 4 | Cut the description into sections | Done |
-| 5 | Blog (and split it into entries) | Next |
-| 6 | Sort sections by label | To do |
+| 5 | Blog | Done |
+| 6 | Sort sections by label | Next |
 | 7 | Attraction with activities glued on (no `<br>`) | To do |
 | 8 | Unlabelled sections: activities or description | To do |
 | 9 | Tidy values | To do |
@@ -80,28 +80,23 @@ Go through the sections in order. The blog starts at the first section that begi
 | Date range + ` - ` | `September 12 to 13, 2026 -`, `July 21 to 25, 2026 -` |
 | Season or month + year + ` - ` | `Summer 2026 -`, `May 2026 -` |
 | Short date | `11/22/25` |
-| Rating | `5/5`, `3/5` (save the rating to `rating`) |
+| Rating | `5/5`, `3/5` (the rating itself is deleted) |
 
 That section **and everything after it** is blog.
 
-Visited pins (name started with `.`) with no date at all and first-person text ("I went...", "I've been...") are all blog.
+Visited pins (name started with `.`) with no date: the blog starts at the first section with first-person words (I, I'm, I've, my, me, we, our) and runs to the end.
 
-### Split the blog into entries
-- A section starting with a date or rating starts a **new entry**.
-- A section without a date is a **continuation** of the current entry (a new paragraph).
+### Storage (decided)
+- One `blog` column. Paragraphs are joined with `<br>`. The date stays at the start of the blog text.
+- A rating at the start (`5/5`) is deleted. The text after it stays in `blog`.
 
-| Pin | Entries |
+| Pin | blog |
 |---|---|
-| Watkins Glen State Park | 2 entries (Sep 12–13 and Sep 13) |
-| Iroquois National Wildlife Refuge | 1 entry, 2 paragraphs |
-| Hudson Highlands State Park | 1 entry |
-| The Ice at Canalside | 1 entry dated `11/22/25` |
-| Buddakan | 1 entry, no date |
-
-### Decision needed
-How to store entries:
-- **A.** One `blog` column, entries separated by ` || `. Simplest.
-- **B.** A separate blog CSV with one row per entry: location, date, text. Cleanest for showing entries on the site. **(Recommended)**
+| Hudson Highlands State Park | `June 24, 2026 - The bull hill full loop...` |
+| Iroquois National Wildlife Refuge | `July 21 to 25, 2026 - ...<br>I would, of course, ...` |
+| The Ice at Canalside | `11/22/25<br>This ice skating rink...` |
+| The Spruce Juice | `if your craving an acai bowl<br>The cafe itself...` |
+| Buddakan | `I went here for a date...` (no date, visited, first person) |
 
 ---
 
@@ -169,7 +164,6 @@ Anything still left without a label:
 
 | Question | Options |
 |---|---|
-| Blog storage | One column with ` \|\| ` between entries, or a separate blog CSV (recommended) |
 | List separator | ` \| ` (current) or `, ` |
 
 ## How to check each step

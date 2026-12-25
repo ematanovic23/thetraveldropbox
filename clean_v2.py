@@ -18,7 +18,6 @@ DESCRIPTION_FIELDS = (
     "activities",
     "winter_activities",
     "summer_activities",
-    "rating",
     "blog",
     "description",
 )
@@ -35,6 +34,37 @@ URL_TRAILING_PUNCTUATION = ".,;#"
 SPACE_BEFORE_LABEL = re.compile(
     r"\s+(?=(?:winter|summer|attractions?|events?):)", re.IGNORECASE
 )
+SECTION_LABEL = re.compile(
+    r"^(?P<label>sunrise overlooks|things to do|some tips|attractions?|events?|"
+    r"winter|summer|features|attention|food)\s*:\s*(?P<value>.*)$",
+    re.IGNORECASE,
+)
+LABEL_FIELDS = {
+    "attraction": "attractions",
+    "attractions": "attractions",
+    "sunrise overlooks": "attractions",
+    "event": "events",
+    "events": "events",
+    "winter": "winter_activities",
+    "summer": "summer_activities",
+    "things to do": "activities",
+}
+# Step 5: a section that starts with one of these begins the blog.
+#   July 18, 2026 -  /  Sep 6, 2026 -  /  September 12 to 13, 2026 -
+#   Summer 2026 -  /  May 2026 -
+#   11/22/25
+#   5/5  (a rating marks the start, then is deleted)
+BLOG_START = re.compile(
+    r"^(?:"
+    r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|spring|summer|fall|autumn|winter)"
+    r"[a-z]*\.?(?:\s+\d{1,2}(?:\s+to\s+\d{1,2})?,?)?\s+20\d{2}\s*-"
+    r"|\d{1,2}/\d{1,2}/\d{2}\b"
+    r"|(?P<rating>\d(?:\.\d)?/5)\b"
+    r")",
+    re.IGNORECASE,
+)
+# First-person words; on a visited pin with no date they mark where the blog starts.
+FIRST_PERSON = re.compile(r"\b(?:i|i'm|i've|i'd|my|me|we|our)\b", re.IGNORECASE)
 
 # Tell Python where to find the CSV files so the next lines can open them.
 data_folder = Path(__file__).resolve().parent / "data" / "combined"
@@ -129,7 +159,7 @@ def empty_record():
     return {field: [] for field in DESCRIPTION_FIELDS}
 
 
-def parse_description(description):
+def parse_description(description, visited):
     """Split one description into a filled-in record without changing the original."""
     record = empty_record()
 
@@ -147,8 +177,13 @@ def parse_description(description):
     # Step 4: cut the rest into a list of sections.
     sections = split_into_sections(remaining_text)
 
-    # Steps 5-9 will go here: blog, labels, attractions without <br>,
-    # and activities. Each one takes its sections out of the list.
+    # Step 5: move the blog (first dated section and everything after it) out.
+    sections = extract_blog(sections, visited, record)
+
+    # Step 6: move labeled sections into their fields.
+    sections = sort_labeled_sections(sections, record)
+
+    # Steps 7-9 will go here: attractions without <br>, activities, and tidy values.
 
     # Whatever sections are still left over become the description.
     if sections:
@@ -165,6 +200,79 @@ def split_into_sections(text):
     # Trim each piece and drop empty ones left by double <br> or removed pieces.
     sections = [section.strip() for section in text.split("<br>")]
     return [section for section in sections if section]
+
+
+def extract_blog(sections, visited, record):
+    """Move the blog sections into the record and return the sections before them."""
+    # The blog starts at the first section that begins with a date or rating.
+    blog_start = None
+    for position, section in enumerate(sections):
+        if BLOG_START.match(section):
+            blog_start = position
+            break
+
+    # A visited pin with no date: the blog starts at the first first-person section.
+    if blog_start is None and visited:
+        for position, section in enumerate(sections):
+            if FIRST_PERSON.search(section):
+                blog_start = position
+                break
+
+    if blog_start is None:
+        return sections
+
+    blog_sections = sections[blog_start:]
+
+    # A rating at the start (5/5) is deleted; the text after it stays in the blog.
+    rating_match = BLOG_START.match(blog_sections[0])
+    if rating_match and rating_match.group("rating"):
+        rest_of_section = blog_sections[0][rating_match.end() :].strip()
+        blog_sections = ([rest_of_section] if rest_of_section else []) + blog_sections[1:]
+
+    record["blog"].extend(blog_sections)
+    return sections[:blog_start]
+
+
+def sort_labeled_sections(sections, record):
+    """Move labeled sections to their fields and return unclassified sections."""
+    remaining_sections = []
+    position = 0
+
+    while position < len(sections):
+        section = sections[position]
+        match = SECTION_LABEL.match(section)
+        if match is None:
+            remaining_sections.append(section)
+            position += 1
+            continue
+
+        label = match.group("label").casefold()
+        field = LABEL_FIELDS.get(label)
+        if field is None:
+            # FEATURES, SOME TIPS, ATTENTION, and FOOD stay in description.
+            remaining_sections.append(section)
+            position += 1
+            continue
+
+        value = match.group("value").strip()
+        values = [value] if value else []
+        position += 1
+
+        if label == "things to do":
+            # Its value can continue on following sections until another label.
+            while position < len(sections):
+                if SECTION_LABEL.match(sections[position]):
+                    break
+                values.append(sections[position].strip())
+                position += 1
+
+        if values:
+            record[field].extend(values)
+        else:
+            # Keep an empty label in the description rather than discarding it.
+            remaining_sections.append(section)
+
+    return remaining_sections
 
 
 def remove_images(text):
@@ -217,7 +325,10 @@ def extract_websites(text, record):
 
 def add_description_fields(data: pd.DataFrame):
     """Parse every description and write each field to its own column."""
-    records = [parse_description(description) for description in data["description"]]
+    records = [
+        parse_description(description, visited == True)
+        for description, visited in zip(data["description"], data["visited"])
+    ]
 
     # Remove columns from a previous run so they can be rebuilt in order.
     data.drop(
