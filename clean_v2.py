@@ -17,38 +17,26 @@ DESCRIPTION_FIELDS = (
     "events",
     "activities",
     "winter_activities",
-    "summer_activities",
+    "notes",
     "blog",
     "description",
 )
-# How the pieces of one field are joined into a single CSV cell.
+# Step 2: how the pieces of one field are joined into a single CSV cell.
 # Text fields keep their paragraph breaks; list fields use a separator.
-FIELD_SEPARATORS = {"blog": "<br>", "description": "<br>"}
+FIELD_SEPARATORS = {"notes": "<br>", "blog": "<br>", "description": "<br>"}
 LIST_SEPARATOR = " | "
-# Characters that end a URL, and punctuation trimmed from the end of one.
+
+# Step 3: characters that end a URL, and punctuation trimmed from the end of one.
 URL_END_CHARACTERS = "<>\"'"
 URL_TRAILING_PUNCTUATION = ".,;#"
+
 # Step 4 makes sure every label starts its own section by putting a <br> in front of it.
 # This finds the space in front of WINTER:, SUMMER:, ATTRACTION(S): or EVENT(S):
 # (any capitalisation) so it can be replaced with <br>.
 SPACE_BEFORE_LABEL = re.compile(
     r"\s+(?=(?:winter|summer|attractions?|events?):)", re.IGNORECASE
 )
-SECTION_LABEL = re.compile(
-    r"^(?P<label>sunrise overlooks|things to do|some tips|attractions?|events?|"
-    r"winter|summer|features|attention|food)\s*:\s*(?P<value>.*)$",
-    re.IGNORECASE,
-)
-LABEL_FIELDS = {
-    "attraction": "attractions",
-    "attractions": "attractions",
-    "sunrise overlooks": "attractions",
-    "event": "events",
-    "events": "events",
-    "winter": "winter_activities",
-    "summer": "summer_activities",
-    "things to do": "activities",
-}
+
 # Step 5: a section that starts with one of these begins the blog.
 #   July 18, 2026 -  /  Sep 6, 2026 -  /  September 12 to 13, 2026 -
 #   Summer 2026 -  /  May 2026 -
@@ -65,6 +53,38 @@ BLOG_START = re.compile(
 )
 # First-person words; on a visited pin with no date they mark where the blog starts.
 FIRST_PERSON = re.compile(r"\b(?:i|i'm|i've|i'd|my|me|we|our)\b", re.IGNORECASE)
+
+# Step 6: a section that starts with a known label, then a colon.
+# "label" is the label without its colon and "value" is the text after it.
+SECTION_LABEL = re.compile(
+    r"^(?P<label>sunrise overlooks|things to do|some tips|attractions?|events?|"
+    r"winter|summer|features|attention|food)\s*:\s*(?P<value>.*)$",
+    re.IGNORECASE,
+)
+# Which field each label's text goes to.
+# FEATURES, SOME TIPS, ATTENTION and FOOD go to notes, so description only shows
+# leftover text. Once description is empty, it gets deleted and notes is renamed description.
+LABEL_FIELDS = {
+    "attraction": "attractions",
+    "attractions": "attractions",
+    "sunrise overlooks": "attractions",
+    "event": "events",
+    "events": "events",
+    "winter": "winter_activities",
+    # Only WINTER marks activities limited to a season; SUMMER ones are regular activities.
+    "summer": "activities",
+    "things to do": "activities",
+    "features": "notes",
+    "some tips": "notes",
+    "attention": "notes",
+    "food": "notes",
+}
+# Labels whose text can continue on the lines under them, until the next label.
+MULTI_LINE_LABELS = {"things to do", "features", "some tips", "attention", "food"}
+
+# Step 7: the words that start an activity list glued onto the end of an attraction line,
+# e.g. "Mesa Arch hiking, climbing, biking". Whole words only, any capitalisation.
+GLUED_ACTIVITY_START = re.compile(r"\b(?:hiking|biking)\b", re.IGNORECASE)
 
 # Tell Python where to find the CSV files so the next lines can open them.
 data_folder = Path(__file__).resolve().parent / "data" / "combined"
@@ -183,7 +203,10 @@ def parse_description(description, visited):
     # Step 6: move labeled sections into their fields.
     sections = sort_labeled_sections(sections, record)
 
-    # Steps 7-9 will go here: attractions without <br>, activities, and tidy values.
+    # Step 7: cut activity lists off the end of attraction lines that had no <br>.
+    sort_attractions_into_fields(record)
+
+    # Steps 8-9 will go here: activities and tidy values.
 
     # Whatever sections are still left over become the description.
     if sections:
@@ -247,18 +270,17 @@ def sort_labeled_sections(sections, record):
             continue
 
         label = match.group("label").casefold()
-        field = LABEL_FIELDS.get(label)
-        if field is None:
-            # FEATURES, SOME TIPS, ATTENTION, and FOOD stay in description.
-            remaining_sections.append(section)
-            position += 1
-            continue
+        field = LABEL_FIELDS[label]
 
-        value = match.group("value").strip()
-        values = [value] if value else []
+        if field == "notes":
+            # Notes keep their label (e.g. "FEATURES:") so it is clear what they are.
+            values = [section]
+        else:
+            value = match.group("value").strip()
+            values = [value] if value else []
         position += 1
 
-        if label == "things to do":
+        if label in MULTI_LINE_LABELS:
             # Its value can continue on following sections until another label.
             while position < len(sections):
                 if SECTION_LABEL.match(sections[position]):
@@ -273,6 +295,38 @@ def sort_labeled_sections(sections, record):
             remaining_sections.append(section)
 
     return remaining_sections
+
+
+def sort_attractions_into_fields(record):
+    """Put each part of an attraction line into its right field: attractions or activities."""
+    attractions = []
+    for attraction_text in record["attractions"]:
+        attraction, activities = split_attraction_text(attraction_text)
+        if attraction:
+            attractions.append(attraction)
+        if activities:
+            record["activities"].append(activities)
+    record["attractions"] = attractions
+
+
+def split_attraction_text(attraction_text):
+    """Split 'Mesa Arch hiking, climbing' into ('Mesa Arch', 'hiking, climbing').
+
+    Cuts at the first whole-word 'hiking' or 'biking' that is not inside parentheses.
+    Returns the text unchanged and an empty string when there is nothing to cut.
+    """
+    for match in GLUED_ACTIVITY_START.finditer(attraction_text):
+        text_before = attraction_text[: match.start()]
+
+        # Skip matches inside parentheses, such as 'bike sun road (biking)'.
+        if text_before.count("(") > text_before.count(")"):
+            continue
+
+        attraction = text_before.rstrip(" ,")
+        activities = attraction_text[match.start() :].strip()
+        return attraction, activities
+
+    return attraction_text, ""
 
 
 def remove_images(text):
